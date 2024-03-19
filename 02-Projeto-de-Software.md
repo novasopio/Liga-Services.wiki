@@ -15,8 +15,8 @@ Um aplicativo que permite ao cliente agendar serviços de acordo com suas necess
 ### Quem é o usuário? 
 > 
 
-### Diferencial? 
->
+### Diferencial 
+> Seu diferencial é que serviços de urgência podem ser solicitados. Estará disponível para plataformas ios e Android.
 
 ### Plataformas?
-> 
+> Estará disponível para plataformas ios e Android.
