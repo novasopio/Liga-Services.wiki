@@ -12,8 +12,8 @@ Um aplicativo que permite ao cliente agendar serviços de acordo com suas necess
 5. Usuário escolhe de acordo com sua preferência, e agenda com o prestador de serviço deixando um pagamento de aviso para garantir o horário.
 6. Agendamento realizado, o serviço é prestado de acordo com data e hora marcada pelo cliente.
 
-### Quem é o usuário? 
-> Cliente de âmbito doméstico. (CONFIRMAR) 
+### Quem é o usuário? (CONFIRMAR) 
+> Cliente de âmbito doméstico. 
 
 ### Diferencial 
 > Seu diferencial é que serviços de urgência podem ser solicitados.
