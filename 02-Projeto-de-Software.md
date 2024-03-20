@@ -1,10 +1,10 @@
-# (NOME) ex: Álbum Inteligente
+# Easy Service
 
 ## Resumo 
 Um aplicativo que permite ao cliente agendar serviços de acordo com suas necessidades, recomendando falar de serviços com base em seu perfil e preferências, assim, os usuários podem selecionar e agendar facilmente o serviço, garantindo a disponibilidade com um pagamento antecipado. 
 
-## Descrição detalhada
-### Funcionamento
+# Descrição detalhada
+## Funcionamento
 1. O cliente faz cadastro no aplicativo fornecendo informações como tamanho da casa/negócio, quantidade de quartos, banheiros, etc., além de suas preferências de serviço e detalhes de contato.
 
 2. Com base nas informações fornecidas pelo cliente, o aplicativo recomenda pacotes de serviços adequados ou permite que o cliente solicite um serviço personalizado.
