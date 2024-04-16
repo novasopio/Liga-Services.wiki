@@ -40,11 +40,11 @@
 > 
 > 
 
-## Requisitos do sistema (EX:RQF-L1) 
+## Requisitos do sistema
 
-### Requisitos funcionais 
+### Requisitos funcionais (EX:RQF-M1) 
 
-**RQF-L1**| Sincronização
+**RQF-M1**| Sincronização
 -----------|--------------
 Função| 
 Descrição| 
@@ -58,9 +58,9 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-### Requisitos Não Funcionais (EX:RQNF-L1) 
+### Requisitos Não Funcionais (EX:RQNF-P1) 
 
-> RQNF-L1 (escrever) 
+> RQNF-P1 (escrever) 
 >
 > 
 > 
