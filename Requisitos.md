@@ -1,9 +1,9 @@
 # **AFAZERES DE CADA UM** 
-* Listar os Requisitos de Usuário no formato de História de Usuários (User Stories) - 4 por integrante daequipe, mínimo de 15. Priorizar os requisitos seguindo o padrão de MoSCoW. 
-* Detalhar requisitos funcionais (1 por integrante da equipe, mínimo de 5), apresentando Função, Descrição, Entradas, Origem, Saídas, Destino, Ação, Pré-condição, Pós-condição, Efeitos Colaterais.
-* Detalhar requisitos não-funcionais (4 por integrante da equipe, mínimo de 15), classificando-os de acordo com as características da norma ISO/IEC 25010.
+* Listar os Requisitos de Usuário no formato de História de Usuários (User Stories) - **4 por integrante da equipe**, mínimo de 15. Priorizar os requisitos seguindo o padrão de MoSCoW. 
+* Detalhar requisitos funcionais (**1 por integrante da equipe**, mínimo de 5), apresentando Função, Descrição, Entradas, Origem, Saídas, Destino, Ação, Pré-condição, Pós-condição, Efeitos Colaterais.
+* Detalhar requisitos não-funcionais (**4 por integrante da equipe**, mínimo de 15), classificando-os de acordo com as características da norma ISO/IEC 25010.
 * Faça a matriz de rastreabilidade entre as Histórias de Usuário e os Requisitos de Sistema
-* Listar as coisas nesse padrão e em ordem alfabética, conforme seu nome colocar sua inicial Ex: UR-S1, RQF-S1, RQNF-S1...  
+* **Listar as coisas nesse padrão e em ordem alfabética, conforme seu nome colocar sua inicial Ex: UR-S1, RQF-S1, RQNF-S1**  
 
 # Requisitos
 
