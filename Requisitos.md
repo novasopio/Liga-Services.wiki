@@ -7,7 +7,7 @@
 
 # Requisitos
 
-## Requisitos de usuário (EX: UR-L1) 
+## Requisitos de usuário (EX: UR-L1) **OBS: Não é necessário ter um cada tópico, podem ter dois ou mais do Lucas no "Deve ter"**
 
 ### Deve ter
 
@@ -15,11 +15,9 @@
 > 
 > 
 >
-> 
 
 ### Deveria 
 
-> 
 > 
 > 
 > 
@@ -31,10 +29,8 @@
 >
 > 
 > 
-> 
 
 ### Teria 
-> 
 > 
 > 
 > 
