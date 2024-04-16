@@ -11,28 +11,28 @@
 
 ### Deve ter
 
-> Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
+> 1 - Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
 > 
 >
 
 ### Deveria 
 
-> Como prestador de serviço, quero receber notificações de novas solicitações de serviço, para que eu possa responder o mais rápido possível.
+> 1 - Como prestador de serviço, quero receber notificações de novas solicitações de serviço, para que eu possa responder o mais rápido possível.
 > 
 > 
 > 
 
 ### Poderia ter 
 
-> Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+> 1 - Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 >
 > 
 > 
 
 ### Teria 
 
-> Como prestador de serviço, quero classificação de estrelas dos usuários, para escolher se quero ou não prestar serviços pra ele.
+> 1 - Como prestador de serviço, quero classificação de estrelas dos usuários, para escolher se quero ou não prestar serviços pra ele.
 > 
 > 
 > 
