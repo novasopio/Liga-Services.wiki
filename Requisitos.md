@@ -1,13 +1,13 @@
 # **AFAZERES DE CADA UM** 
 * Listar os Requisitos de Usuário no formato de História de Usuários (User Stories) - 4 por integrante daequipe, mínimo de 15. Priorizar os requisitos seguindo o padrão de MoSCoW. 
 * Detalhar requisitos funcionais (1 por integrante da equipe, mínimo de 5), apresentando Função, Descrição, Entradas, Origem, Saídas, Destino, Ação, Pré-condição, Pós-condição, Efeitos Colaterais.
-* Detalhar requisitos não-funcionais (4 por integrante da equipe, mínimo de 15), classificando-os deacordo com as características da norma ISO/IEC 25010.
+* Detalhar requisitos não-funcionais (4 por integrante da equipe, mínimo de 15), classificando-os de acordo com as características da norma ISO/IEC 25010.
 * Faça a matriz de rastreabilidade entre as Histórias de Usuário e os Requisitos de Sistema
-* Listar as coisas nesse padrão, conforme seu nome colocar sua inicial Ex: UR-S01, RQF-S01, RQNF-S01...  
+* Listar as coisas nesse padrão, conforme seu nome colocar sua inicial Ex: UR-S1, RQF-S1, RQNF-S1...  
 
 # Requisitos
 
-## Requisitos de usuário (EX: UR-G01) 
+## Requisitos de usuário (EX: UR-G1) 
 
 ### Deve ter
 
@@ -40,7 +40,7 @@
 > 
 > 
 
-## Requisitos do sistema (EX:RQF-G01) 
+## Requisitos do sistema (EX:RQF-G1) 
 
 ### Requisitos funcionais 
 
@@ -56,3 +56,42 @@ Ação|
 Pré-condição| 
 Pós-condição| 
 Efeitos colaterais| 
+
+
+### Requisitos Não Funcionais (EX:RQNF-G1) 
+
+> RQNF-G1 (escrever) 
+>
+> 
+> 
+>
+
+## Matriz de Rastreabilidade 
+
+|       |UR-G1|UR-G2|UR-G3|UR-G4|UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
+|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+RQF-G1| 
+RQF-L1| 
+RQF-M1|
+RQF-P1|
+RQF-S1|
+RQNF-G1|
+RQNF-G2|
+RQNF-G3|
+RQNF-G4|
+RQNF-L1|
+RQNF-L2|
+RQNF-L3|
+RQNF-L4|
+RQNF-M1|
+RQNF-M2|
+RQNF-M3|
+RQNF-M4|
+RQNF-P1|
+RQNF-P2|
+RQNF-P3|
+RQNF-P4|
+RQNF-S1|
+RQNF-S2|
+RQNF-S3|
+RQNF-S4|
