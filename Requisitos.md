@@ -45,4 +45,14 @@
 ### Requisitos funcionais 
 
 **RQF-G01**| Sincronização
------------|--------------------
+-----------|--------------
+Função| 
+Descrição| 
+Entradas| 
+Origem|
+Saídas 
+Destino| 
+Ação| 
+Pré-condição| 
+Pós-condição| 
+Efeitos colaterais| 
