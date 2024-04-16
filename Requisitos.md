@@ -7,13 +7,42 @@
 
 # Requisitos
 
-## Requisitos de usuário 
+## Requisitos de usuário (EX: UR-G01) 
 
 ### Deve ter
 
 > 
-> alskalsk 
-> alkslds 
-> lasklsk 
+> 
+> 
+>
+> 
 
 ### Deveria 
+
+> 
+> 
+> 
+> 
+> 
+
+### Poderia ter 
+
+> 
+>
+> 
+> 
+> 
+
+### Teria 
+> 
+> 
+> 
+> 
+> 
+
+## Requisitos do sistema (EX:RQF-G01) 
+
+### Requisitos funcionais 
+
+**RQF-G01**| Sincronização
+-----------|--------------------
