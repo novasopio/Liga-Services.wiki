@@ -7,7 +7,7 @@
 
 # Requisitos
 
-## Requisitos de usuário (EX: UR-G1) 
+## Requisitos de usuário (EX: UR-L1) 
 
 ### Deve ter
 
@@ -40,11 +40,11 @@
 > 
 > 
 
-## Requisitos do sistema (EX:RQF-G1) 
+## Requisitos do sistema (EX:RQF-L1) 
 
 ### Requisitos funcionais 
 
-**RQF-G01**| Sincronização
+**RQF-L1**| Sincronização
 -----------|--------------
 Função| 
 Descrição| 
@@ -58,9 +58,9 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-### Requisitos Não Funcionais (EX:RQNF-G1) 
+### Requisitos Não Funcionais (EX:RQNF-L1) 
 
-> RQNF-G1 (escrever) 
+> RQNF-L1 (escrever) 
 >
 > 
 > 
@@ -68,17 +68,12 @@ Efeitos colaterais|
 
 ## Matriz de Rastreabilidade 
 
-|       |UR-G1|UR-G2|UR-G3|UR-G4|UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
-|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-RQF-G1| 
+|       |UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
+|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 RQF-L1| 
 RQF-M1|
 RQF-P1|
 RQF-S1|
-RQNF-G1|
-RQNF-G2|
-RQNF-G3|
-RQNF-G4|
 RQNF-L1|
 RQNF-L2|
 RQNF-L3|
