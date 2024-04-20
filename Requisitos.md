@@ -14,7 +14,9 @@
 > Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
 > 
->
+> UR-S1 Como cliente em potencial, quero um registro de usuário para minha segurança. 
+
+> UR-S2 Como prestador de serviço, eu quero um sistema de mensagens diretas entre cliente e técnico. 
 
 ### Deveria 
 
@@ -22,17 +24,18 @@
 > 
 > 
 > 
+> UR-S3 Como cliente em potencial, gostaria de informações detalhadas sobre o prestador de serviços, para avaliar a confiabilidade do mesmo. 
 
 ### Poderia ter 
 
 > Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 >
 > 
-> 
+> UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes e produtos ecológicos. 
 
 ### Teria 
 
-> Como prestador de serviço, quero classificação de estrelas dos usuários, para escolher se quero ou não prestar serviços pra ele.
+> Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero ou não contratar seu trabalho.
 > 
 > 
 > 
