@@ -42,7 +42,21 @@
 
 ## Requisitos do sistema
 
-### Requisitos funcionais (EX:RQF-M1) 
+### Requisitos funcionais
+
+**RQF-L1**| Sincronização
+-----------|--------------
+Função| 
+Descrição| 
+Entradas| 
+Origem|
+Saídas 
+Destino| 
+Ação| 
+Pré-condição| 
+Pós-condição| 
+Efeitos colaterais| 
+
 
 **RQF-M1**| Sincronização
 -----------|--------------
@@ -57,6 +71,32 @@ Pré-condição|
 Pós-condição| 
 Efeitos colaterais| 
 
+
+**RQF-P1**| Sincronização
+-----------|--------------
+Função| 
+Descrição| 
+Entradas| 
+Origem|
+Saídas 
+Destino| 
+Ação| 
+Pré-condição| 
+Pós-condição| 
+Efeitos colaterais| 
+
+**RQF-S1**| Sincronização
+-----------|--------------
+Função| 
+Descrição| 
+Entradas| 
+Origem|
+Saídas 
+Destino| 
+Ação| 
+Pré-condição| 
+Pós-condição| 
+Efeitos colaterais| 
 
 ### Requisitos Não Funcionais (EX:RQNF-P1) 
 
