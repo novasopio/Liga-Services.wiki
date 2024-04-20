@@ -87,8 +87,8 @@ Efeitos colaterais|
 
 **RQF-S1**| Sincronização
 -----------|--------------
-Função| 
-Descrição| 
+Função| Encontrar e agendar uma variedade de serviços domésticos.
+Descrição| Este aplicativo é uma plataforma que conecta clientes a prestadores de serviços domésticos, oferecendo agendamento flexível, comunicação direta e avaliações transparentes.
 Entradas| 
 Origem|
 Saídas 
