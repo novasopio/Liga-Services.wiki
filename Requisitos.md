@@ -88,15 +88,15 @@ Efeitos colaterais|
 **RQF-S1**| Sincronização
 -----------|--------------
 Função| Encontrar e agendar uma variedade de serviços domésticos.
-Descrição| Este aplicativo é uma plataforma que conecta clientes a prestadores de serviços domésticos, oferecendo agendamento flexível, comunicação direta e avaliações transparentes.
-Entradas| 
-Origem|
-Saídas 
-Destino| 
-Ação| 
-Pré-condição| 
-Pós-condição| 
-Efeitos colaterais| 
+Descrição| Este aplicativo é uma plataforma que conecta clientes ao técnico de serviços domésticos, oferecendo agendamento flexível, comunicação direta e avaliações transparentes.
+Entradas| Dados do cliente, Preferências de serviço, Disponibilidade do prestador de serviço, Dados do prestador de serviço.
+Origem| Leitura dos dados fornecida no cadastro inicial. 
+Saídas| Recomendações de serviços, Agendamento de serviços, Comunicação entre cliente e prestador de serviço, Pagamento automatizado, Feedback e Avaliações, Atualizações de perfil de ambos. 
+Destino| Banco de dados, Chat de conversa entre os indivíduos, Recibo para o cliente.
+Ação| Tendo como entrada os dados de identificação do cliente e do técnico de serviço, são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade, processar os pagamentos de forma segura e automática, coletar feedbacks para melhoria contínua, garantir uma experiência satisfatória para todos os envolvidos, e é emitido um recibo para o cliente. 
+Pré-condição| Dispositivo compatível, Cadastro de usuário
+Pós-condição| Serviço concluído, Pagamento processado, Feedback e Registro de dados.
+Efeitos colaterais| Exclusão digital.
 
 ### Requisitos Não Funcionais (EX:RQNF-P1) 
 
