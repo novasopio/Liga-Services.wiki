@@ -1,15 +1,15 @@
 ## História de usuário 
 
-### Deve ter 
+### Must Have
 > UR-S1 Como usuário, desejo uma página inicial que me permita encontrar serviços desejados ou recomendações personalizadas.
 
 > UR-S2 Como prestador de serviço, quero um sistema de mensagens diretas entre cliente e técnico.
 
-### Deveria 
+### Should Have
 
 > UR-S3 Como cliente em potencial, gostaria de informações fornecidas sobre o prestador de serviços, para avaliar a confiabilidade do mesmo.
 
-### Poderia ter 
+### Could Have
 
 > UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes e produtos ecológicos.
 
