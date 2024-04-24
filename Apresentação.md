@@ -21,11 +21,11 @@
 -----------|--------------
 Função| Encontrar e agendar uma variedade de serviços domésticos.
 Descrição| Fornecer uma visão geral das principais funcionalidades e serviços disponíveis.
-Entradas| Personalização com base nas preferências do usuário, Preferências de serviço.
-Origem| Leitura dos dados fornecida no cadastro inicial
-Saídas| Recomendações de serviços, Agendamento de serviços, Comunicação entre cliente e prestador de serviço.
-Destino| Banco de dados do software, Chat de conversa entra cliente e profissional.
-Ação| Tendo como entrada os dados de identificação do cliente e do técnico de serviço, são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade. 
+Entradas| Personalização com base nas preferências do usuário.
+Origem| Leitura dos dados fornecida no cadastro inicial. 
+Saídas| Recomendações de serviços desejados.
+Destino| Banco de dados do software.
+Ação| Tendo como entrada os dados de preferências de serviço do cliente são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade. 
 Pré-condição| Dispositivo compatível, Cadastro de usuário.
 Pós-condição| Serviço concluído e Registro de dados.
 Efeitos colaterais| 
