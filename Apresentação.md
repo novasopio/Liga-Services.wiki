@@ -7,11 +7,11 @@
 
 ### Should Have
 
-> UR-S3 Como cliente em potencial, gostaria de informações fornecidas sobre o prestador de serviços, para avaliar a confiabilidade do mesmo.
+> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma
 
 ### Could Have
 
-> UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes.
+> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 
 ## Requisitos de sistema 
 
@@ -43,10 +43,10 @@ Efeitos colaterais| Site em manutenção.
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-S1|UR-S2|UR-S3|UR-S4|
+|     |UR-S1|UR-S2|UR-L3|UR-S4|
 |-----|-----|-----|-----|-----|
 RQF-S1| X | | 
-RQNF-L2| X |
+RQNF-L2| |
 RQNF-S2| | X |
 RQNF-L1| | | | 
 RQNF-P1| X | 
