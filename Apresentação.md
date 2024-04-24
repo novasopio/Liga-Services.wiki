@@ -33,21 +33,20 @@ Efeitos colaterais| Site em manutenção.
 
 ### Requisitos Não Funcionais
 
-> RQNF-S1 O sistema deve garantir a privacidade e segurança dos dados do usuário durante o processo de registro. [Segurança] 
+> RQNF-L2 Deve lidar eficientemente com um grande volume de usuários. [Desempenho]
 
 > RQNF-S2 O aplicativo deve conter a criptografia das mensagens. [Segurança] 
 
-> RQNF-S3 O sistema deve apresentar informações detalhadas sobre o prestador de serviços de forma clara. [Usabilidade]
+> RQNF-L1 O software deve funcionar perfeitamente em diferentes telas (desktop HD, FULL HD, QUAD HD, 4K, etc). [Portabilidade]
 
-> RQNF-S4 O sistema deve ser capaz de integrar fornecedores que adotem práticas sustentáveis. [Ambientais]
-
+> RQNF-P1 Deve ser compatível em iOS e Android. [Portabilidade]
 
 ## Matriz de Rastreabilidade 
 
 |     |UR-S1|UR-S2|UR-S3|UR-S4|
 |-----|-----|-----|-----|-----|
 RQF-S1| X | | 
-RQNF-S1| X |
+RQNF-L2| X |
 RQNF-S2| | X |
-RQNF-S3| | | X | 
-RQNF-S4| | | | X |
+RQNF-L1| | | | 
+RQNF-P1| X | 
