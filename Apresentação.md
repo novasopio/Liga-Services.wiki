@@ -11,7 +11,7 @@
 
 ### Could Have
 
-> UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes e produtos ecológicos.
+> UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes.
 
 ## Requisitos de sistema 
 
@@ -28,7 +28,7 @@ Destino| Banco de dados do software.
 Ação| Tendo como entrada os dados de preferências de serviço do cliente são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade. 
 Pré-condição| Dispositivo compatível, Cadastro de usuário.
 Pós-condição| Serviço encontrado e agendado.
-Efeitos colaterais| 
+Efeitos colaterais| Site em manutenção.
 
 
 ### Requisitos Não Funcionais
