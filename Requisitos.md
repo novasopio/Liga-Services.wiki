@@ -7,7 +7,7 @@
 
 # Requisitos
 
-## Requisitos de usuário (EX: UR-L1) **OBS: por exemplo não é necessário ter um em cada tópico, podem ter dois ou mais de cada pessoa**
+## Histórias de usuário (EX: UR-L1) **OBS: por exemplo não é necessário ter um em cada tópico, podem ter dois ou mais de cada pessoa**
 
 ### Deve ter
 
