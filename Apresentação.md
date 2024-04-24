@@ -7,7 +7,7 @@
 
 ### Should Have
 
-> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma
+> UR-L2 Como prestador de serviço, quero receber notificações de novas solicitações de serviço, para que eu possa responder o mais rápido possível. 
 
 ### Could Have
 
@@ -43,10 +43,10 @@ Efeitos colaterais| Site em manutenção.
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-S1|UR-S2|UR-L3|UR-S4|
+|     |UR-S1|UR-S2|UR-L2|UR-L3|
 |-----|-----|-----|-----|-----|
 RQF-S1| X | | 
-RQNF-L2| |
+RQNF-L2| | | X |
 RQNF-S2| | X |
 RQNF-L1| | | | 
 RQNF-P1| X | 
