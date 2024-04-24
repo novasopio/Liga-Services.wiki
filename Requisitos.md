@@ -14,7 +14,7 @@
 > UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
 > 
-> UR-S1 Como cliente em potencial, quero um registro de usuário para minha segurança. 
+> UR-S1 Como usuário, desejo uma página inicial que me permita encontrar serviços desejados ou recomendações personalizadas. 
 
 > UR-S2 Como prestador de serviço, eu quero um sistema de mensagens diretas entre cliente e técnico. 
 
@@ -139,7 +139,7 @@ Efeitos colaterais|
 RQF-L1| 
 RQF-M1|
 RQF-P1|
-RQF-S1| | | | | | | | | | | | | X | X | X | X | 
+RQF-S1| | | | | | | | | | | | | X |
 RQNF-L1|
 RQNF-L2| | X | 
 RQNF-L3|
