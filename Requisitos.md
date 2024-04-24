@@ -100,13 +100,13 @@ Efeitos colaterais| Exclusão digital.
 
 ### Requisitos Não Funcionais (EX:RQNF-P1) 
 
-> RQNF-L1 (escrever) 
+> RQNF-L1 O software deve funcionar perfeitamente em diferentes telas (desktop HD, FULL HD, QUAD HD, 4K, etc). [Portabilidade]
 
 > RQNF-L2 Deve lidar eficientemente com um grande volume de usuários. [Desempenho] 
 
-> RQNF-L3
+> RQNF-L3 
 
-> RQNF-L4
+> RQNF-L4 
 
 > RQNF-M1 O software deve suportar múltiplos idiomas. [Usabilidade]
 
