@@ -1,4 +1,4 @@
-## História de usuário 
+## Requisitos de usuário 
 
 ### Must Have
 > UR-S1 Como usuário, desejo uma página inicial que me permita encontrar serviços desejados ou recomendações personalizadas.
