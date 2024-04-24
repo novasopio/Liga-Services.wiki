@@ -1,7 +1,7 @@
 ## História de usuário 
 
 ### Deve ter 
-> UR-S1 Como cliente em potencial, quero um registro de usuário para minha segurança.
+> UR-S1 Como usuário, desejo uma página inicial que me permita encontrar serviços desejados ou recomendações personalizadas.
 
 > UR-S2 Como prestador de serviço, quero um sistema de mensagens diretas entre cliente e técnico.
 
@@ -17,18 +17,18 @@
 
 ### Requisitos funcionais 
 
-**RQF-S1**| Página inicial
+**RQF-S1**| Página inicial 
 -----------|--------------
 Função| Encontrar e agendar uma variedade de serviços domésticos.
-Descrição| Este aplicativo é uma plataforma que conecta clientes ao técnico de serviços domésticos, oferecendo agendamento flexível, comunicação direta e avaliações transparentes.
-Entradas| Dados do cliente, Preferências de serviço, Disponibilidade do prestador de serviço, Dados do prestador de serviço.
-Origem| Leitura dos dados fornecida no cadastro inicial. 
-Saídas| Recomendações de serviços, Agendamento de serviços, Comunicação entre cliente e prestador de serviço, Pagamento automatizado, Feedback e Avaliações, Atualizações de perfil de ambos. 
-Destino| Banco de dados, Chat de conversa entre os indivíduos, Recibo para o cliente.
-Ação| Tendo como entrada os dados de identificação do cliente e do técnico de serviço, são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade, processar os pagamentos de forma segura e automática, coletar feedbacks para melhoria contínua, garantir uma experiência satisfatória para todos os envolvidos, e é emitido um recibo para o cliente. 
+Descrição| Fornecer uma visão geral das principais funcionalidades e serviços disponíveis.
+Entradas| Personalização com base nas preferências do usuário, Preferências de serviço.
+Origem| Leitura dos dados fornecida no cadastro inicial
+Saídas| Recomendações de serviços, Agendamento de serviços, Comunicação entre cliente e prestador de serviço.
+Destino| Banco de dados do software, Chat de conversa entra cliente e profissional.
+Ação| Tendo como entrada os dados de identificação do cliente e do técnico de serviço, são solicitados o serviço adequado (de forma agendada ou urgente); os dados do serviço são armazenados no banco de dados; assim sendo capaz de executar os serviços com qualidade. 
 Pré-condição| Dispositivo compatível, Cadastro de usuário.
-Pós-condição| Serviço concluído, Pagamento processado, Feedback e Registro de dados.
-Efeitos colaterais| Exclusão digital.
+Pós-condição| Serviço concluído e Registro de dados.
+Efeitos colaterais| 
 
 
 ### Requisitos Não Funcionais
@@ -46,7 +46,7 @@ Efeitos colaterais| Exclusão digital.
 
 |     |UR-S1|UR-S2|UR-S3|UR-S4|
 |-----|-----|-----|-----|-----|
-RQF-S1| X | X | X | X | 
+RQF-S1| X | | 
 RQNF-S1| X |
 RQNF-S2| | X |
 RQNF-S3| | | X | 
