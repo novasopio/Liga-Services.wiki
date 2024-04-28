@@ -9,7 +9,7 @@
 
 ## Histórias de usuário (EX: UR-L1) **OBS: por exemplo não é necessário ter um em cada tópico, podem ter dois ou mais de cada pessoa**
 
-### Deve ter
+### Must Have
 
 > UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
@@ -18,7 +18,7 @@
 
 > UR-S2 Como prestador de serviço, eu quero um sistema de mensagens diretas entre cliente e técnico. 
 
-### Deveria 
+### Should Have
 
 > UR-L2 Como prestador de serviço, quero receber notificações de novas solicitações de serviço, para que eu possa responder o mais rápido possível.
 > 
@@ -26,14 +26,14 @@
 > 
 > UR-S3 Como cliente em potencial, gostaria de informações detalhadas sobre o prestador de serviços, para avaliar a confiabilidade do mesmo. 
 
-### Poderia ter 
+### Could Have
 
 > UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 >
 > 
 > UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes e produtos ecológicos. 
 
-### Teria 
+### Would Have
 
 > UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero ou não contratar seu trabalho.
 > 
