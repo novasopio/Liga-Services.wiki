@@ -13,8 +13,7 @@
 
 > UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
-> 
-> UR-S1 Como usuário, desejo uma página inicial que me permita encontrar serviços desejados ou recomendações personalizadas. 
+> UR-S1 Como usuário, desejo prestadores de serviço. 
 
 > UR-S2 Como prestador de serviço, eu quero um sistema de mensagens diretas entre cliente e técnico. 
 
@@ -44,16 +43,17 @@
 
 ### Requisitos funcionais
 
-**RQF-L1**| Sincronização
+**RQF-L1**| Parte do pagamento adiantado
 -----------|--------------
-Função| 
-Descrição| 
-Entradas| 
-Origem|
-Saídas 
-Destino| 
-Ação| 
-Pré-condição| 
+Função| Adiantar parte do pagamento do serviço ao prestador.
+Descrição| Para dar início ao serviço, o site/app cobra do solicitante um adiantamento de parte do pagamento; O prestador se assegura de calote.
+Entradas| Solicitação do serviço; Cobrança.
+Origem| Checagem de cliente; checagem de prestador; checagem de serviço.
+Saídas| Pagamento; recibo; liberação do serviço.
+Destino| Pagamento assegurado no banco de dados até a finalização do serviço; recibo para o solicitante; aviso de pagamento concluído ao prestador.
+Ação| É feita a solicitação do serviço; o prestador dá o aceite; o sistema faz a cobrança de parte do pagamento ao solicitante; é feito o pagamento que é guardado em um banco de dados; é enviado um recibo para o solicitante; o prestador é notificado.
+Requer| Prestador aceitar a solicitação.
+Pré-condição| Fazer a solicitação na área "Agendar Serviços".
 Pós-condição| 
 Efeitos colaterais| 
 
@@ -100,9 +100,9 @@ Efeitos colaterais|
 
 ### Requisitos Não Funcionais (EX:RQNF-P1) 
 
-> RQNF-L1 O software deve funcionar perfeitamente em diferentes telas (desktop HD, FULL HD, QUAD HD, 4K, etc). [Portabilidade]
+> RQNF-L1 O software deve ser compatível com todas as telas de 2012 para frente. [Portabilidade]
 
-> RQNF-L2 Deve lidar eficientemente com um grande volume de usuários. [Desempenho] 
+> RQNF-L2 Deve lidar com um grande volume de usuários. [Desempenho] 
 
 > RQNF-L3 
 
