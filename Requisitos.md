@@ -19,7 +19,7 @@
 
 ### Should Have
 
-> UR-L2 Como prestador de serviço, quero receber notificações de novas solicitações de serviço, para que eu possa responder o mais rápido possível.
+> UR-L2 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 > 
 > 
 > 
@@ -28,13 +28,13 @@
 ### Could Have
 
 > UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
->
+> UR-L4 Como prestador, quero receber parte do pagamento do serviço solicitado, para me assegurar de que não vou tomar calote.
 > 
 > UR-S4 Como cliente, gostaria de serviços de sustentabilidade, onde eu possa contratar métodos de trabalho ambientalmente conscientes e produtos ecológicos. 
 
 ### Would Have
 
-> UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero ou não contratar seu trabalho.
+> UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero ou não contratar seu trabalho.
 > 
 > 
 > 
@@ -136,7 +136,7 @@ Efeitos colaterais|
 
 |     |UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-RQF-L1| 
+RQF-L1| | | | X |
 RQF-M1|
 RQF-P1|
 RQF-S1| | | | | | | | | | | | | X |
