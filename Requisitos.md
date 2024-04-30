@@ -84,7 +84,7 @@ Pré-condição|
 Pós-condição| 
 Efeitos colaterais| 
 
-**RQF-P1**| Sincronização
+**RQF-S1**| Sincronização
 -----------|--------------
 Função| 
 Descrição| 
