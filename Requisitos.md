@@ -3,7 +3,7 @@
 * Detalhar requisitos funcionais (**1 por integrante da equipe**, mínimo de 5), apresentando Função, Descrição, Entradas, Origem, Saídas, Destino, Ação, Pré-condição, Pós-condição, Efeitos Colaterais.
 * Detalhar requisitos não-funcionais (**4 por integrante da equipe**, mínimo de 15), classificando-os de acordo com as características da norma ISO/IEC 25010.
 * Faça a matriz de rastreabilidade entre as Histórias de Usuário e os Requisitos de Sistema
-* **Listar as coisas nesse padrão e em ordem alfabética, conforme seu nome colocar sua inicial Ex: UR-S1, RQF-S1, RQNF-S1**  
+* **Listar as coisas nesse padrão e em ordem alfabética, conforme seu nome colocar sua inicial Ex: UR-L1,UR-M1, UR-P1, UR-S1**  
 
 # Requisitos
 
@@ -15,26 +15,30 @@
 > 
 > 
 
+> UR-S1 Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
+
 > 
+
 ### Should Have
 
 > UR-L2 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
-> 
+
+> UR-L3 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
 > 
 > 
 >  
 
 ### Could Have
 
-> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+> UR-L4 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 
-> UR-L4 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
+>
 > 
-> 
+> UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
 ### Would Have
 
-> UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero ou não contratar seu trabalho.
+> UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 > 
 > 
 > 
@@ -90,16 +94,16 @@ Efeitos colaterais|
 -----------|--------------
 Função| Agendar um serviço de forma urgente ou data e hora específica.
 Descrição| Reserva um horário, data, local e os detalhes do serviço a ser prestado. 
-Entradas| Informações de cadastro inicial do cliente; serviço personalizado/urgente.
+Entradas| Informações de cadastro inicial do cliente.
 Origem| Armazém de dados do sistema de cadastro do cliente. 
 Saídas| As opções mais relevantes de serviço são propostas ao cliente.
 Destino| SMS do pedido de serviço enviado ao trabalhador solicitado. 
-Ação| Com os dados do cliente do sistema de cadastro, o cliente especifica o serviço desejado, incluindo detalhes de urgência se houver. Com base nessas informações o sistema apresenta opções relevantes ao cliente, o qual faz a seleção do trabalhador. Então, uma solicitação é criada, detalhando a data, hora, local e especificações do serviço. Assim, um SMS é enviado ao prestador de serviço designado, informando sobre o pedido e permitindo que se prepare para atender à solicitação do cliente.
+Ação| Com os dados do cliente do sistema de cadastro, o cliente especifica o serviço desejado. Com base nessas informações o sistema apresenta opções relevantes ao cliente, o qual faz a seleção do trabalhador. Então, uma solicitação é criada, detalhando a data, hora, local e especificações do serviço. Assim, um SMS é enviado ao prestador de serviço designado, informando sobre o pedido e permitindo que se prepare para atender à solicitação do cliente.
 Pré-condição| Cadastro inicial do cliente.
 Pós-condição| Confirmação de agendamento de serviço.
 Efeitos colaterais| 
 
-### Requisitos Não Funcionais (EX:RQNF-P1) 
+### Requisitos Não Funcionais
 
 > RQNF-L1 O software deve ser compatível com todas as telas de 2012 para frente. [Portabilidade]
 
@@ -141,7 +145,7 @@ Efeitos colaterais|
 RQF-L1| | | | |
 RQF-M1|
 RQF-P1|
-RQF-S1| | | | | | | | | | | | | |
+RQF-S1| | | | | | | | | | | | | X |
 RQNF-L1|
 RQNF-L2| | | 
 RQNF-L3|
