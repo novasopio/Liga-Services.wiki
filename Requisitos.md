@@ -109,7 +109,7 @@ Efeitos colaterais|
 
 > RQNF-L2 O software deve lidar com no mínimo 100.000 usuários simultâneos. [Desempenho] 
 
-> RQNF-L3 
+> RQNF-L3 O software deve carregar qualquer página em até 5 segundos. [Desempenho]
 
 > RQNF-L4 
 
