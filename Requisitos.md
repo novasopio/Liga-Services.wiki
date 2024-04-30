@@ -59,7 +59,7 @@ Ação| É feita a solicitação do serviço; o prestador dá o aceite; o sistem
 Requer| Prestador aceitar a solicitação.
 Pré-condição| Fazer a solicitação na área "Agendar Serviços".
 Pós-condição| A solicitação após aceita pelo prestador e paga pelo solicitante, é registrada no banco de dados, gerando recibo disponível no app/site.
-Efeitos colaterais| Possível lentidão no envio dos dados de pagamento devido a problemas de rede do usuário.
+Efeitos colaterais| Durante o envio dos dados de pagamento o site/app fica inutilizável até o carregamento completo.
 
 
 **RQF-M1**| ...
@@ -107,7 +107,7 @@ Efeitos colaterais|
 
 > RQNF-L1 O software deve ser compatível com todas as telas de 2012 para frente. [Portabilidade]
 
-> RQNF-L2 Deve lidar com um grande volume de usuários. [Desempenho] 
+> RQNF-L2 O software deve lidar com no mínimo 100.000 usuários simultâneos. [Desempenho] 
 
 > RQNF-L3 
 
