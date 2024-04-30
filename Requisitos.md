@@ -12,30 +12,43 @@
 ### **Must Have**
 
 > UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
+
 > 
+
 > UR-P1 Como prestador de serviço, quero poder fazer contrapropostas referentes à valores e horários (caso não seja um serviço urgente). 
+
 > UR-S1 Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
 
 ### **Should Have**
 
 > UR-L2 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+
 > UR-L3 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
+
 > 
+
 > UR-P2 Como prestador de serviço, desejo 
+
 >  
 
 ### **Could Have**
 
 > UR-L4 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+
 >
+
 > UR-P3
+
 > UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
 ### **Would Have**
 
 > UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
+
 > 
+
 > 
+
 > 
 
 ## Requisitos do sistema
