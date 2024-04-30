@@ -27,7 +27,7 @@
 
 > 
 
-> UR-P2 Como prestador de serviço, desejo 
+> UR-P2 Como um usuário do site, desejo uma experiência de navegação rápida e fluida, então espero que o site seja otimizado para carregar em menos de 3 segundos.
 
 >  
 
