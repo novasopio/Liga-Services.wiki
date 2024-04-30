@@ -62,7 +62,7 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-M1**| (detalhes de funções)
+**RQF-M1**| ...
 -----------|--------------
 Função| 
 Descrição| 
@@ -76,7 +76,7 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-P1**| (detalhes de funções) 
+**RQF-P1**| ...
 -----------|--------------
 Função| 
 Descrição| 
@@ -131,11 +131,11 @@ Efeitos colaterais|
 
 > RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
-> RQNF-S2 O software deve suportar múltiplos idiomas. [Usabilidade]
+> RQNF-S2 O software deve suportar idiomas como o Português, Inglês, Espanhol. [Usabilidade]
 
-> RQNF-S3 
+> RQNF-S3 O app deve garantir a segurança dos dados do usuário com criptografia, autenticação e autorização. [Segurança]
 
-> RQNF-S4 
+> RQNF-S4 O sistema deve ser capaz de recomendar serviços em até de 15 segundos. [Desempenho]
 
 
 ## Matriz de Rastreabilidade 
