@@ -9,34 +9,29 @@
 
 ## Histórias de usuário (EX: UR-L1) **OBS: por exemplo não é necessário ter um em cada tópico, podem ter dois ou mais de cada pessoa**
 
-### Must Have
+### **Must Have**
 
 > UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
 > 
-> 
-
+> UR-P1 Como prestador de serviço, quero poder fazer contrapropostas referentes à valores e horários (caso não seja um serviço urgente). 
 > UR-S1 Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
 
-> 
-
-### Should Have
+### **Should Have**
 
 > UR-L2 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
-
 > UR-L3 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
 > 
-> 
+> UR-P2 Como prestador de serviço, desejo 
 >  
 
-### Could Have
+### **Could Have**
 
 > UR-L4 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
-
 >
-> 
+> UR-P3
 > UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
-### Would Have
+### **Would Have**
 
 > UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 > 
@@ -59,7 +54,7 @@ Ação| É feita a solicitação do serviço; o prestador dá o aceite; o sistem
 Requer| Prestador aceitar a solicitação.
 Pré-condição| Fazer a solicitação na área "Agendar Serviços".
 Pós-condição| A solicitação após aceita pelo prestador e paga pelo solicitante, é registrada no banco de dados, gerando recibo disponível no app/site.
-Efeitos colaterais| Durante o envio dos dados de pagamento o site/app fica inutilizável até o carregamento completo.
+Efeitos colaterais| Possível lentidão no envio dos dados de pagamento devido a problemas de rede do usuário.
 
 
 **RQF-M1**| ...
@@ -76,17 +71,17 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-P1**| ...
+**RQF-P1**| O aceitamento ou não de serviço por parte do prestador
 -----------|--------------
-Função| 
-Descrição| 
+Função| Aceitar Serviço
+Descrição| Esta função permite ao prestador de serviço analisar e aceitar ou recusar uma solicitação de serviço recebida através do aplicativo/site.
 Entradas| 
-Origem|
-Saídas 
-Destino| 
-Ação| 
-Pré-condição| 
-Pós-condição| 
+Origem| Pedido de serviço agendado ou urgente
+Saídas| Confirmação de aceitação ou recusa da solicitação // Status atualizado da solicitação no aplicativo/site (aceitada ou recusada).
+Destino| SMS ao solicitante com o status do pedido atualizado
+Ação| O prestador de serviço acessa o aplicativo/site, analisa uma solicitação de serviço pendente, e decide se aceita ou recusa a solicitação. Se aceita, confirma a aceitação; se recusa, fornece uma razão opcional para a recusa.
+Pré-condição| O prestador de serviço precisa estar logado na plataforma e deve haver pelo menos uma solicitação de serviço pendente para análise.
+Pós-condição| O status da solicitação é atualizado conforme a decisão do prestador (aceita ou recusada). Se a solicitação é aceita, o serviço é agendado e o cliente é notificado da confirmação.
 Efeitos colaterais| 
 
 
@@ -107,9 +102,9 @@ Efeitos colaterais|
 
 > RQNF-L1 O software deve ser compatível com todas as telas de 2012 para frente. [Portabilidade]
 
-> RQNF-L2 O software deve lidar com no mínimo 100.000 usuários simultâneos. [Desempenho] 
+> RQNF-L2 Deve lidar com um grande volume de usuários. [Desempenho] 
 
-> RQNF-L3 O software deve carregar qualquer página em até 5 segundos. [Desempenho]
+> RQNF-L3 
 
 > RQNF-L4 
 
