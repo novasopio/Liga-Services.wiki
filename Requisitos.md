@@ -37,7 +37,7 @@
 
 >
 
-> UR-P3
+> UR-P3 Como um cliente, gostaria de ter a opção de salvar prestadores de serviço favoritos em uma lista de favoritos no site, para facilitar o acesso e a contratação de profissionais que já trabalhei ou que desejo contatar novamente no futuro.
 
 > UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
