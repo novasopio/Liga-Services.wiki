@@ -58,8 +58,8 @@ Destino| Pagamento assegurado no banco de dados até a finalização do serviço
 Ação| É feita a solicitação do serviço; o prestador dá o aceite; o sistema faz a cobrança de parte do pagamento ao solicitante; é feito o pagamento que é guardado em um banco de dados; é enviado um recibo para o solicitante; o prestador é notificado.
 Requer| Prestador aceitar a solicitação.
 Pré-condição| Fazer a solicitação na área "Agendar Serviços".
-Pós-condição| 
-Efeitos colaterais| 
+Pós-condição| A solicitação após aceita pelo prestador e paga pelo solicitante, é registrada no banco de dados, gerando recibo disponível no app/site.
+Efeitos colaterais| Possível lentidão no envio dos dados de pagamento devido a problemas de rede do usuário.
 
 
 **RQF-M1**| ...
