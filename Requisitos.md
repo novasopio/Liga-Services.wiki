@@ -27,7 +27,8 @@
 ### Could Have
 
 > UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
-> UR-L4 Como prestador, quero receber parte do pagamento do serviço solicitado, para me assegurar de que não vou tomar calote.
+
+> UR-L4 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
 > 
 > 
 
@@ -45,8 +46,8 @@
 **RQF-L1**| Parte do pagamento adiantado
 -----------|--------------
 Função| Adiantar parte do pagamento do serviço ao prestador.
-Descrição| Para dar início ao serviço, o site/app cobra do solicitante um adiantamento de parte do pagamento; O prestador se assegura de calote.
-Entradas| Solicitação do serviço; Cobrança.
+Descrição| Para dar início ao serviço, o site/app cobra do solicitante um adiantamento de parte do pagamento.
+Entradas| Solicitação do serviço.
 Origem| Checagem de cliente; checagem de prestador; checagem de serviço.
 Saídas| Pagamento; recibo; liberação do serviço.
 Destino| Pagamento assegurado no banco de dados até a finalização do serviço; recibo para o solicitante; aviso de pagamento concluído ao prestador.
@@ -57,7 +58,7 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-M1**| Sincronização
+**RQF-M1**| (detalhes de funções)
 -----------|--------------
 Função| 
 Descrição| 
@@ -71,7 +72,7 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-P1**| Sincronização
+**RQF-P1**| (detalhes de funções) 
 -----------|--------------
 Função| 
 Descrição| 
@@ -84,17 +85,18 @@ Pré-condição|
 Pós-condição| 
 Efeitos colaterais| 
 
-**RQF-S1**| Sincronização
+
+**RQF-S1**| Agendamento de serviço
 -----------|--------------
-Função| 
-Descrição| 
-Entradas| 
-Origem|
-Saídas 
-Destino| 
-Ação| 
-Pré-condição| 
-Pós-condição| 
+Função| Agendar um serviço de forma urgente ou data e hora específica.
+Descrição| Reserva um horário, data, local e os detalhes do serviço a ser prestado. 
+Entradas| Informações de cadastro inicial do cliente; serviço personalizado/urgente.
+Origem| Armazém de dados do sistema de cadastro do cliente. 
+Saídas| As opções mais relevantes de serviço são propostas ao cliente.
+Destino| SMS do pedido de serviço enviado ao trabalhador solicitado. 
+Ação| Com os dados do cliente do sistema de cadastro, o cliente especifica o serviço desejado, incluindo detalhes de urgência se houver. Com base nessas informações o sistema apresenta opções relevantes ao cliente, o qual faz a seleção do trabalhador. Então, uma solicitação é criada, detalhando a data, hora, local e especificações do serviço. Assim, um SMS é enviado ao prestador de serviço designado, informando sobre o pedido e permitindo que se prepare para atender à solicitação do cliente.
+Pré-condição| Cadastro inicial do cliente.
+Pós-condição| Confirmação de agendamento de serviço.
 Efeitos colaterais| 
 
 ### Requisitos Não Funcionais (EX:RQNF-P1) 
@@ -107,7 +109,7 @@ Efeitos colaterais|
 
 > RQNF-L4 
 
-> RQNF-M1 O software deve suportar múltiplos idiomas. [Usabilidade]
+> RQNF-M1 
 
 > RQNF-M2
 
@@ -115,7 +117,7 @@ Efeitos colaterais|
 
 > RQNF-M4
 
-> RQNF-P1 Deve ser compatível em iOS e Android. [Portabilidade]
+> RQNF-P1 
 
 > RQNF-P2
 
@@ -123,9 +125,9 @@ Efeitos colaterais|
 
 > RQNF-P4
 
-> RQNF-S1
+> RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
-> RQNF-S2 
+> RQNF-S2 O software deve suportar múltiplos idiomas. [Usabilidade]
 
 > RQNF-S3 
 
