@@ -177,11 +177,11 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 > RQNF-L5 Em caso de falha no sistema, o aplicativo deve recarregar em até 15s. [Desempenho]
 
-> RQNF-P1
+> RQNF-P1 O software deve incluir ferramentas de monitoramento de desempenho em tempo real, permitindo o acompanhamento do uso do sistema, identificando erros de desempenho e otimizando recursos conforme necessário. [Desempenho]
 
-> RQNF-P2 
+> RQNF-P2 O pagamento deve ser processado em até 1 minuto. [Desempenho]
 
-> RQNF-P3 
+> RQNF-P3 O aplicativo deve ter uma funcionalidade fluída [Usabilidade]
 
 > RQNF-P4 
 
