@@ -100,15 +100,15 @@ Pós-condição|
 Efeitos colaterais| 
 
 
-**RQF-P1**| O aceitamento ou não de serviço por parte do prestador
+**RQF-P1**| Confirmação de solicitação de serviço
 -----------|--------------
-Função| Aceitar Serviço
-Descrição| Esta função permite ao prestador de serviço analisar e aceitar ou recusar uma solicitação de serviço recebida através do aplicativo.
-Entradas| Solicitação de serviço recebida pelo prestador de serviço.
-Origem| Pedido de serviço agendado ou urgente
-Saídas| Confirmação de aceitação ou recusa da solicitação // Status atualizado da solicitação no aplicativo/site (aceitada ou recusada).
-Destino| SMS ao solicitante com o status do pedido atualizado
-Ação| O prestador de serviço acessa o aplicativo/site, analisa uma solicitação de serviço pendente, e decide se aceita ou recusa a solicitação. Se aceita, confirma a aceitação; se recusa, fornece uma razão opcional para a recusa.
+Função| Aceitar serviço requisitado.
+Descrição| Esta função permite ao prestador de serviço analise e aceita uma solicitação de serviço recebida através do aplicativo.
+Entradas| Solicitação de serviço recebida.
+Origem| Pedido de serviço agendado ou urgente.
+Saídas| Confirmação de que a solicitação de serviço foi aceita.
+Destino| SMS de confirmação ao cliente; Status do pedido atualizado.
+Ação| Após receber uma solicitação de serviço, o prestador analisa os detalhes e decide aceitar através do aplicativo. Após a confirmação, o sistema registra a aceitação e envia um SMS e uma notificação ao cliente, atualizando o status da solicitação. Esses passos garantem uma resposta rápida e clara ao cliente, registrando a aceitação do serviço pelo prestador no sistema do aplicativo.
 Pré-condição| O prestador de serviço precisa estar logado na plataforma e deve haver pelo menos uma solicitação de serviço pendente para análise.
 Pós-condição| O status da solicitação é atualizado conforme a decisão do prestador (aceita ou recusada). Se a solicitação é aceita, o serviço é agendado e o cliente é notificado da confirmação.
 Efeitos colaterais| 
