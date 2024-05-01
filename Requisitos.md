@@ -35,23 +35,24 @@
 
 ### **Could Have**
 
->  UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 
-> 
+> UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 
 >
 
-> UR-P3 
+> 
 
 > UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
 ### **Would Have**
 
-> UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
-
 > 
 
-> UR-P4 Como prestador de serviço, desejaria ter cursos profissionalizantes e de aperfeiçoamento para a a área que atuo dentro do site/aplicativo.
+
+> UR-P3 Como cliente, quero adicionar meus prestadores de serviço favoritos em uma lista no site, para simplificar futuras contratações.
+
+> UR-P4 Como prestador de serviços, desejo ter acesso a tutoriais em vídeo de capacitação profissional, para aprimorar minhas habilidades. 
 
 > 
 
@@ -59,19 +60,18 @@
 
 ### Requisitos funcionais
 
-**RQF-L1**| Parte do pagamento adiantado
+**RQF-L1**| Parte do pagamento (50%)
 -----------|--------------
-Função| Adiantar parte do pagamento do serviço ao prestador.
-Descrição| Para dar início ao serviço, o site/app cobra do solicitante um adiantamento de parte do pagamento.
-Entradas| Solicitação do serviço.
-Origem| Checagem de cliente; checagem de prestador; checagem de serviço.
+Função| Adiantar parte do pagamento do serviço ao trabalhador.
+Descrição| Para dar início ao serviço, o aplicativo cobra do cliente um adiantamento de parte do pagamento.
+Entradas| Solicitação do serviço aceita.
+Origem| Agendamento de serviço.
 Saídas| Pagamento; recibo; liberação do serviço.
-Destino| Pagamento assegurado no banco de dados até a finalização do serviço; recibo para o solicitante; aviso de pagamento concluído ao prestador.
-Ação| É feita a solicitação do serviço; o prestador dá o aceite; o sistema faz a cobrança de parte do pagamento ao solicitante; é feito o pagamento que é guardado em um banco de dados; é enviado um recibo para o solicitante; o prestador é notificado.
-Requer| Prestador aceitar a solicitação.
-Pré-condição| Fazer a solicitação na área "Agendar Serviços".
-Pós-condição| A solicitação após aceita pelo prestador e paga pelo solicitante, é registrada no banco de dados, gerando recibo disponível no app/site.
-Efeitos colaterais| Possível lentidão no envio dos dados de pagamento devido a problemas de rede do usuário.
+Destino| O pagamento é armazenado no banco de dados até a finalização do serviço; o cliente recebe um recibo; o profissional é notificado da conclusão do pagamento. 
+Ação| Após o pedido do serviço, o prestador aceita o trabalho e o sistema procede uma cobrança parcial ao cliente. Após o pagamento ser efetuado, registrado e armazenado no banco de dados, é enviado imediatamente um recibo ao profissional. Em seguida, o prestador é notificado da transação e está apto a começar o trabalho.
+Pré-condição| Agendar um serviços.
+Pós-condição| Serviço realizado.
+Efeitos colaterais| Aplicativo indisponível ao contratante no momento do pagamento.
 
 
 **RQF-M1**| ...
