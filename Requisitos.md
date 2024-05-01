@@ -177,15 +177,15 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 > RQNF-L5 Em caso de falha no sistema, o aplicativo deve recarregar em até 15s. [Desempenho]
 
-> RQNF-P1 O software deve incluir ferramentas de monitoramento de desempenho em tempo real, permitindo o acompanhamento do uso do sistema, identificando erros de desempenho e otimizando recursos conforme necessário. [Desempenho]
+> RQNF-P1 O software deve incluir ferramentas de monitoramento de desempenho em tempo real, permitindo o acompanhamento do uso, identificando erros de desempenho e otimizando funcionalidades conforme necessário. [Desempenho]
 
 > RQNF-P2 O pagamento deve ser processado em até 1 minuto. [Desempenho]
 
-> RQNF-P3 O aplicativo deve ter uma funcionalidade fluída [Usabilidade]
+> RQNF-P3 O site deve ser acessível a usuários com diferentes habilidades e necessidades, aderindo a padrões de acessibilidade web, como WCAG (Web Content Accessibility Guidelines) [Usabilidade]
 
-> RQNF-P4 
+> RQNF-P4 O aplicativo deve conter ferramenta de comunicação entre administradores e usuários [Funcionalidade]
 
-> RQNF-P5 
+> RQNF-P5 Deve ser implementado um sistema de backup e recuperação de dados seguro [Segurança]
 
 > RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
