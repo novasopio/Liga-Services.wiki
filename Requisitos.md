@@ -47,7 +47,7 @@
 
 > 
 
-> 
+> UR-P4 Como prestador de serviço, desejaria ter cursos profissionalizantes e de aperfeiçoamento para a a área que atuo dentro do site/aplicativo.
 
 > 
 
@@ -88,7 +88,7 @@ Efeitos colaterais|
 -----------|--------------
 Função| Aceitar Serviço
 Descrição| Esta função permite ao prestador de serviço analisar e aceitar ou recusar uma solicitação de serviço recebida através do aplicativo/site.
-Entradas| 
+Entradas| Solicitação de serviço recebida pelo prestador de serviço.
 Origem| Pedido de serviço agendado ou urgente
 Saídas| Confirmação de aceitação ou recusa da solicitação // Status atualizado da solicitação no aplicativo/site (aceitada ou recusada).
 Destino| SMS ao solicitante com o status do pedido atualizado
@@ -129,13 +129,13 @@ Efeitos colaterais|
 
 > RQNF-M4
 
-> RQNF-P1 
+> RQNF-P1 O site deve ser facilmente mantido e atualizado, facilitando a realização de futuras alterações, correções de bugs e implementação de novos recursos. [Manutenibilidade]
 
-> RQNF-P2
+> RQNF-P2 O site deve ser capaz de interagir e integrar-se com outros sistemas e serviços externos, como sistemas de pagamento online e sistemas de notificação por e-mail, garantindo uma boa experiência de usuário. [Interoperabilidade]
 
-> RQNF-P3
+> RQNF-P3 O site deve fornecer registros detalhados de atividades e transações realizadas pelos usuários, permitindo a rastreabilidade completa de ações e eventos para fins de análise de segurança. [Rastreabilidade]
 
-> RQNF-P4
+> RQNF-P4 O site deve ser capaz de se adaptar dinamicamente a diferentes velocidades de conexão à internet dos usuários, garantindo uma experiência de usuário otimizada mesmo em conexões de baixa qualidade. [Adaptabilidade]
 
 > RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
