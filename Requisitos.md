@@ -102,16 +102,29 @@ Efeitos colaterais|
 
 **RQF-P1**| Confirmação de solicitação de serviço
 -----------|--------------
-Função| Aceitar serviço requisitado.
+Função| Aceitar o serviço requisitado.
 Descrição| Esta função permite ao prestador de serviço analise e aceita uma solicitação de serviço recebida através do aplicativo.
 Entradas| Solicitação de serviço recebida.
 Origem| Pedido de serviço agendado ou urgente.
-Saídas| Confirmação de que a solicitação de serviço foi aceita.
-Destino| SMS de confirmação ao cliente; Status do pedido atualizado.
-Ação| Após receber uma solicitação de serviço, o prestador analisa os detalhes e decide aceitar através do aplicativo. Após a confirmação, o sistema registra a aceitação e envia um SMS e uma notificação ao cliente, atualizando o status da solicitação. Esses passos garantem uma resposta rápida e clara ao cliente, registrando a aceitação do serviço pelo prestador no sistema do aplicativo.
-Pré-condição| O prestador de serviço precisa estar logado na plataforma e deve haver pelo menos uma solicitação de serviço pendente para análise.
-Pós-condição| O status da solicitação é atualizado conforme a decisão do prestador (aceita ou recusada). Se a solicitação é aceita, o serviço é agendado e o cliente é notificado da confirmação.
+Saídas| Solicitação de serviço aceita.
+Destino| SMS de confirmação de serviço ao cliente; Status do pedido atualizado.
+Ação| Após receber uma solicitação de serviço, o prestador analisa os detalhes e decide aceitar através do aplicativo. Após a confirmação, o sistema registra a confirmação, envia um SMS e uma notificação ao cliente, atualizando o status da solicitação. Esses passos garantem uma resposta rápida e clara ao cliente.
+Pré-condição| Solicitação de serviço emitida. 
+Pós-condição| O prestador entra em contato com o cliente para esclarecer quaisquer dúvidas ou requisitos adicionais.
 Efeitos colaterais| 
+
+**RQF-P2**| Dispensar solicitação de serviço
+-----------|--------------
+Função|  Recusar um serviço requisitado.
+Descrição| Esta função permite ao prestador de serviço analise e dispense uma solicitação de serviço recebida através do aplicativo.
+Entradas| Solicitação de serviço recebida.
+Origem| Pedido de serviço agendado ou urgente.
+Saídas| Solicitação de serviço foi recusada.
+Destino| SMS de dispensa de serviço ao cliente; Status do pedido atualizado.
+Ação| Após receber uma solicitação de serviço, o prestador analisa os detalhes e decide negar através do aplicativo. Após o pedido de serviço ser recusado, o sistema registra a dispensa, envia um SMS e uma notificação ao cliente, atualizando o status da solicitação. Esses passos garantem uma resposta rápida e clara ao cliente.
+Pré-condição| Solicitação de serviço emitida. 
+Pós-condição| O cliente retorna para procurar outro prestador de serviço disponível.
+Efeitos colaterais| Falta de confiabilidade por parte do prestador de serviço. 
 
 
 **RQF-S1**| Agendamento de serviço
