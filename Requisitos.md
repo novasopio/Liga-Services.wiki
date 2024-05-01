@@ -7,43 +7,47 @@
 
 # Requisitos
 
-## Histórias de usuário (EX: UR-L1) **OBS: por exemplo não é necessário ter um em cada tópico, podem ter dois ou mais de cada pessoa**
+## Histórias de usuário
 
 ### **Must Have**
 
-> UR-L1 Como usuário solicitante, quero buscar serviços por categoria de prestadores, para que fique mais fácil de encontrar um prestador de serviços específico.
+> UR-L1 Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro um prestador de serviços específico.
 
 > 
 
-> UR-P1 Como prestador de serviço, quero poder fazer contrapropostas referentes à valores e horários (caso não seja um serviço urgente). 
+> UR-P1 Como prestador de serviço, gostaria de ter a capacidade de fazer contrapropostas de valores e horários, para garantir flexibilidade tanto para o provedor quanto para o cliente.
+
+> UR-P2 Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
 
 > UR-S1 Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
 
 ### **Should Have**
 
-> UR-L2 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+> 
 
-> UR-L3 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
+> UR-L2 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
 
 > 
 
-> UR-P2 Como um usuário do site, desejo uma experiência de navegação rápida e fluida, então espero que o site seja otimizado para carregar em menos de 3 segundos.
+> 
 
 >  
 
 ### **Could Have**
 
-> UR-L4 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+>  UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para que eu possa pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+
+> 
 
 >
 
-> UR-P3 Como um cliente, gostaria de ter a opção de salvar prestadores de serviço favoritos em uma lista de favoritos no site, para facilitar o acesso e a contratação de profissionais que já trabalhei ou que desejo contatar novamente no futuro.
+> UR-P3 
 
 > UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
 ### **Would Have**
 
-> UR-L5 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
+> UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 
 > 
 
@@ -151,17 +155,12 @@ Efeitos colaterais|
 |     |UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 RQF-L1| | | | |
-RQF-M1|
 RQF-P1|
 RQF-S1| | | | | | | | | | | | | X |
 RQNF-L1|
 RQNF-L2| | | 
 RQNF-L3|
 RQNF-L4|
-RQNF-M1|
-RQNF-M2|
-RQNF-M3|
-RQNF-M4|
 RQNF-P1|
 RQNF-P2|
 RQNF-P3|
