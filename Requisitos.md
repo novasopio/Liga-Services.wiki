@@ -169,13 +169,13 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 > RQNF-L1 O software deve ser compatível com todas as telas de smartphones e notbooks de 2016 para frente. [Portabilidade]
 
-> RQNF-L2 O app deve suportar cerca 100.000 usuários simultaneamente. [Desempenho] 
+> RQNF-L2 O aplicativo deve suportar cerca 100.000 usuários simultaneamente. [Desempenho] 
 
-> RQNF-L3 
+> RQNF-L3 A solicitação de serviço será cancelada após 1 hora sem pagamento. [Confiabilidade] 
 
-> RQNF-L4 
+> RQNF-L4 O aplicativo não pode ultrapassar o tamanho de 400MB. [Desempenho] 
 
-> RQNF-L5 
+> RQNF-L5 Em caso de falha no sistema, o aplicativo deve recarregar em até 15s. [Desempenho]
 
 > RQNF-P1
 
