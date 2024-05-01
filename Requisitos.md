@@ -154,8 +154,8 @@ Saídas| Disponibilidade dos serviços mencionados em tempo real.
 Destino| SMS imediato do pedido de serviço enviado ao trabalhador solicitado. 
 Ação| Após receber a solicitação de um serviço urgente, o sistema deve verificar a disponibilidade em tempo real dos trabalhadores cadastrados que possuem as habilidades necessárias para realizar o serviço solicitado. Assim, identificado o trabalhador mais adequado, o sistema deve enviar imediatamente um SMS direto para o trabalhador, minimizando o tempo de espera do cliente e garantindo uma resposta rápida, contendo os detalhes do pedido de serviço.
 Pré-condição| Cadastro inicial do cliente
-Pós-condição| SMS diretamente para o trabalhador.
-Efeitos colaterais| Aumento no custo do serviço.
+Pós-condição| Confirmação de agendamento de serviço; SMS diretamente para o trabalhador.
+Efeitos colaterais| Aumento de custo do serviço.
 
 ### Requisitos Não Funcionais
 
