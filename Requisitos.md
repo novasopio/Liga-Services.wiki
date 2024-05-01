@@ -157,6 +157,19 @@ Pré-condição| Cadastro inicial do cliente
 Pós-condição| Confirmação de agendamento de serviço; SMS diretamente para o trabalhador.
 Efeitos colaterais| Aumento de custo do serviço.
 
+**RQF-S3**| Avaliação e feedback
+-----------|--------------
+Função| Coletar dados dos serviços prestados. 
+Descrição| Melhorar, aprimorar e estimular a qualidade do serviços.
+Entradas| Comentários; Classificação por estrelas.
+Origem| Clientes.
+Saídas| Relatório de desempenho. 
+Destino| Prestador do serviço.
+Ação| O sistema recebe os comentários e classificações dos clientes, processa esses dados para criar um relatório de desempenho, incluindo análises quantitativas e seleção de comentários. Esse relatório é encaminhado ao prestador do serviço correspondente. Essa ação fornece aos prestadores de serviço informações sobre seu desempenho e feedbacks dos clientes, permitindo que identifiquem áreas de melhoria.
+Pré-condição| Notificação de conclusão do serviço.
+Pós-condição| O pagamento é enviado ao trabalhador. 
+Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prestadores de serviço.
+
 ### Requisitos Não Funcionais
 
 > RQNF-L1 O software deve ser compatível com todas as telas de smartphones e notbooks de 2016 para frente. [Portabilidade]
