@@ -11,50 +11,52 @@
 
 ### **Must Have**
 
-> UR-L1 Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro um prestador de serviços específico.
+> UR-L Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro um prestador de serviços específico.
 
-> 
+> UR-L Como trabalhador, quero registra a conclusão do serviço no aplicativo, para trazer observações relevante sobre o trabalho realizado.
 
-> UR-P1 Como prestador de serviço, gostaria de ter a capacidade de fazer contrapropostas de valores e horários, para garantir flexibilidade tanto para o provedor quanto para o cliente.
+> UR-P Como prestador de serviço, gostaria de ter a capacidade de fazer contrapropostas de valores e horários, para garantir flexibilidade tanto para o provedor quanto para o cliente.
 
-> UR-P2 Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
+> UR-P Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
 
-> UR-S1 Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
+> UR-S Como cliente, quero agendar um serviço com data e hora específica, para que seja conveniente com meus horários. 
+
+> UR-S Como usuário, quero ser notificado sobre a conclusão do serviço para que eu possa efetuar o restante do pagamento. 
 
 ### **Should Have**
 
-> 
+> UR-L Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
 
-> UR-L2 Como prestador, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
+> UR-L Como prestador de serviço, quero um chat de conversas para que eu possa informar atualizações sobre o progresso do serviço. 
 
-> 
+> UR-P
 
-> 
+> UR-S Como cliente, quero avaliar o serviço realizado, para contribuir com o crescimento do aplicativo. 
 
->  
+> UR-S
 
 ### **Could Have**
 
-> UR-L3 Como usuário visitante, quero fotos de serviços já feitos, para pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
+> UR-L Como usuário visitante, quero fotos de serviços já feitos, para pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 
-> UR-L4 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
+> UR-L Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 
->
+> UR-P 
 
-> 
+> UR-S Como usuário, quero opções de controle por voz, para auxiliar pessoas com deficiências motoras ou visuais.
 
-> UR-S4 Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
+> UR-S Como cliente, quero uma notificação de conclusão do serviço com fotos, para realizar um feedback de satisfação no aplicativo. 
 
 ### **Would Have**
 
-> 
+> UR-L
 
+> UR-P Como cliente, quero adicionar meus prestadores de serviço favoritos em uma lista no site, para simplificar futuras contratações.
 
-> UR-P3 Como cliente, quero adicionar meus prestadores de serviço favoritos em uma lista no site, para simplificar futuras contratações.
+> UR-P Como prestador de serviços, desejo ter acesso a tutoriais em vídeo de capacitação profissional, para aprimorar minhas habilidades. 
 
-> UR-P4 Como prestador de serviços, desejo ter acesso a tutoriais em vídeo de capacitação profissional, para aprimorar minhas habilidades. 
+> UR-S Como cliente em potencial, gostaria de prestadores de serviços que adotam práticas ecológicas, para evitar o uso de substâncias tóxicas e poluentes.
 
-> 
 
 ## Requisitos do sistema
 
@@ -85,19 +87,6 @@ Ação| Após a conclusão do serviço, se o cliente não estiver satisfeito com
 Pré-condição| Conclusão do serviço.
 Pós-condição| Reembolso emitido para o cliente.
 Efeitos colaterais| O processo de aprovação do estorno pode demorar de 1 a 2 dias úteis.
-
-**RQF-M1**| ...
------------|--------------
-Função| 
-Descrição| 
-Entradas| 
-Origem|
-Saídas 
-Destino| 
-Ação| 
-Pré-condição| 
-Pós-condição| 
-Efeitos colaterais| 
 
 
 **RQF-P1**| Confirmação de solicitação de serviço
@@ -199,11 +188,14 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-RQF-L1| | | | |
+|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|UR-S5
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+RQF-L1| | X| | |
+RQF-L2| | | |
 RQF-P1|
 RQF-S1| | | | | | | | | X |
+RQF-S2| | | | | | | | | | | | |
+RQF-S3| | | | | | | | | | X | | |
 RQNF-L1|
 RQNF-L2| | | 
 RQNF-L3|
