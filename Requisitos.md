@@ -203,15 +203,15 @@ RQF-P2| | | | | | | | | | | | | | | | | X |
 RQF-S1| | | | | | | | | | | | | | | X |
 RQF-S2| | | | | | | | | | X |
 RQF-S3| | | | | | | | | | | | | | | | | | | X |
-RQNF-L1|
-RQNF-L2| 
+RQNF-L1| | | | | X | 
+RQNF-L2|  | | | | | | | | | | | | | | | | X |
 RQNF-L3|
 RQNF-L4|
 RQNF-P1|
 RQNF-P2|
 RQNF-P3|
 RQNF-P4|
-RQNF-S1| | | | | | | | | | | | | |
-RQNF-S2| | | | | | | | | | | | | | |
-RQNF-S3| | | | | | | | | | | | | | |  | 
-RQNF-S4| | | | | | | | | | | | | | | | |
+RQNF-S1| | | | | X | 
+RQNF-S2| | | | X | 
+RQNF-S3| | | | X |
+RQNF-S4| | | | | | | | | X |
