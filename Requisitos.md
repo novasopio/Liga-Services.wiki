@@ -175,13 +175,17 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 > RQNF-L4 
 
-> RQNF-P1 O site deve ser facilmente mantido e atualizado, facilitando a realização de futuras alterações, correções de bugs e implementação de novos recursos. [Manutenibilidade]
+> RQNF-L5 
 
-> RQNF-P2 O site deve ser capaz de interagir e integrar-se com outros sistemas e serviços externos, como sistemas de pagamento online e sistemas de notificação por e-mail, garantindo uma boa experiência de usuário. [Interoperabilidade]
+> RQNF-P1
 
-> RQNF-P3 O site deve fornecer registros detalhados de atividades e transações realizadas pelos usuários, permitindo a rastreabilidade completa de ações e eventos para fins de análise de segurança. [Rastreabilidade]
+> RQNF-P2 
 
-> RQNF-P4 O site deve ser capaz de se adaptar dinamicamente a diferentes velocidades de conexão à internet dos usuários, garantindo uma experiência de usuário otimizada mesmo em conexões de baixa qualidade. [Adaptabilidade]
+> RQNF-P3 
+
+> RQNF-P4 
+
+> RQNF-P5 
 
 > RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
@@ -190,6 +194,8 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 > RQNF-S3 O app deve garantir a segurança dos dados do usuário com criptografia, autenticação e autorização. [Segurança]
 
 > RQNF-S4 O sistema deve ser capaz de recomendar serviços em até de 15 segundos. [Desempenho]
+
+> RQNF-S5 O aplicativo deve conter comando de voz. [Usabilidade]
 
 
 ## Matriz de Rastreabilidade 
@@ -204,14 +210,17 @@ RQF-S1| | | | | | | | | | | | | | | X |
 RQF-S2| | | | | | | | | | X |
 RQF-S3| | | | | | | | | | | | | | | | | | | X |
 RQNF-L1| | | | | X | 
-RQNF-L2|  | | | | | | | | | | | | | | | | X |
+RQNF-L2| | | | | | | | | | | | | | | | | X |
 RQNF-L3|
 RQNF-L4|
+RQNF-L5|
 RQNF-P1|
 RQNF-P2|
 RQNF-P3|
 RQNF-P4|
+RQNF-P5|
 RQNF-S1| | | | | X | 
 RQNF-S2| | | | X | 
 RQNF-S3| | | | X |
 RQNF-S4| | | | | | | | | X |
+RQNF-S5| | | | | | | | | | | | | | | | | | | | | X |
