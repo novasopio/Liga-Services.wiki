@@ -73,6 +73,18 @@ Pré-condição| Agendar um serviços.
 Pós-condição| Serviço realizado.
 Efeitos colaterais| Aplicativo indisponível ao contratante no momento do pagamento.
 
+**RQF-L2**| Reembolso de 50% do valor acordado
+-----------|--------------
+Função| Devolver o valor pago para o cliente
+Descrição| O aplicativo devolve o dinheiro pago para o solicitante em caso de comprovação de serviço mal feito.
+Entradas| Serviço concluído.
+Origem| Solicitação do serviço.
+Saídas| Solicitação de estorno do valor pago no adiantamento.
+Destino| Banco de dados do sistema; Conta bancária do cliente. 
+Ação| Após a conclusão do serviço, se o cliente não estiver satisfeito com o serviço ele poderá abrir uma reclamação, sendo necessário enviar fotos e vídeos para comprovar sua insatisfação. O prestador de serviço é informado desde o início dessas condições. Após a verificação, o estorno será liberado. 
+Pré-condição| Conclusão do serviço.
+Pós-condição| Reembolso emitido para o cliente.
+Efeitos colaterais| O processo de aprovação do estorno pode demorar de 1 a 2 dias úteis.
 
 **RQF-M1**| ...
 -----------|--------------
@@ -165,7 +177,7 @@ Efeitos colaterais| Aumento no custo do serviço.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 RQF-L1| | | | |
 RQF-P1|
-RQF-S1| | | | | | | | | | | | | X |
+RQF-S1| | | | | | | | | X |
 RQNF-L1|
 RQNF-L2| | | 
 RQNF-L3|
