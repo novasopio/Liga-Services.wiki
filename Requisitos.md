@@ -91,7 +91,7 @@ Efeitos colaterais|
 **RQF-P1**| O aceitamento ou não de serviço por parte do prestador
 -----------|--------------
 Função| Aceitar Serviço
-Descrição| Esta função permite ao prestador de serviço analisar e aceitar ou recusar uma solicitação de serviço recebida através do aplicativo/site.
+Descrição| Esta função permite ao prestador de serviço analisar e aceitar ou recusar uma solicitação de serviço recebida através do aplicativo.
 Entradas| Solicitação de serviço recebida pelo prestador de serviço.
 Origem| Pedido de serviço agendado ou urgente
 Saídas| Confirmação de aceitação ou recusa da solicitação // Status atualizado da solicitação no aplicativo/site (aceitada ou recusada).
@@ -104,7 +104,7 @@ Efeitos colaterais|
 
 **RQF-S1**| Agendamento de serviço
 -----------|--------------
-Função| Agendar um serviço de forma urgente ou data e hora específica.
+Função| Agendar um serviço com data e hora específica.
 Descrição| Reserva um horário, data, local e os detalhes do serviço a ser prestado. 
 Entradas| Informações de cadastro inicial do cliente.
 Origem| Armazém de dados do sistema de cadastro do cliente. 
@@ -115,23 +115,32 @@ Pré-condição| Cadastro inicial do cliente.
 Pós-condição| Confirmação de agendamento de serviço.
 Efeitos colaterais| 
 
+
+**RQF-S2**| Serviço urgente
+-----------|--------------
+Função| Solicitar um serviço urgente.
+Descrição| Agendar um serviço de necessidade imediata de assistência ou realização de uma tarefa que não pode esperar.
+Entradas| Solicitação de um serviço personalizado.
+Origem| Armazém Função| Solicitar um serviço urgente.
+Descrição| Agendar um serviço de necessidade imediata de assistência ou realização de uma tarefa que não pode esperar.
+Entradas| Solicitação de um serviço personalizado.
+Origem| Armazém de dados do sistema de cadastro do cliente; Filtros e categorias de serviço. 
+Saídas| Disponibilidade dos serviços mencionados em tempo real. 
+Destino| SMS imediato do pedido de serviço enviado ao trabalhador solicitado. 
+Ação| Após receber a solicitação de um serviço urgente, o sistema deve verificar a disponibilidade em tempo real dos trabalhadores cadastrados que possuem as habilidades necessárias para realizar o serviço solicitado. Assim, identificado o trabalhador mais adequado, o sistema deve enviar imediatamente um SMS direto para o trabalhador, minimizando o tempo de espera do cliente e garantindo uma resposta rápida, contendo os detalhes do pedido de serviço.
+Pré-condição| Cadastro inicial do cliente
+Pós-condição| SMS diretamente para o trabalhador.
+Efeitos colaterais| Aumento no custo do serviço.
+
 ### Requisitos Não Funcionais
 
-> RQNF-L1 O software deve ser compatível com todas as telas de 2012 para frente. [Portabilidade]
+> RQNF-L1 O software deve ser compatível com todas as telas de smartphones e notbooks de 2016 para frente. [Portabilidade]
 
-> RQNF-L2 Deve lidar com um grande volume de usuários. [Desempenho] 
+> RQNF-L2 O app deve suportar cerca 100.000 usuários simultaneamente. [Desempenho] 
 
 > RQNF-L3 
 
 > RQNF-L4 
-
-> RQNF-M1 
-
-> RQNF-M2
-
-> RQNF-M3
-
-> RQNF-M4
 
 > RQNF-P1 O site deve ser facilmente mantido e atualizado, facilitando a realização de futuras alterações, correções de bugs e implementação de novos recursos. [Manutenibilidade]
 
@@ -152,8 +161,8 @@ Efeitos colaterais|
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-M1|UR-M2|UR-M3|UR-M4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-P1|UR-P2|UR-P3|UR-P4|UR-S1|UR-S2|UR-S3|UR-S4|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 RQF-L1| | | | |
 RQF-P1|
 RQF-S1| | | | | | | | | | | | | X |
