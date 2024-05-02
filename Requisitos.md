@@ -213,17 +213,17 @@ RQF-S2| | | | | | | | | | X |
 RQF-S3| | | | | | | | | | | | | | | | | | | X |
 RQNF-L1| | | | | X | 
 RQNF-L2| | | | | | | | | | | | | | | | | X |
-RQNF-L3|
-RQNF-L4|
-RQNF-L5|
-RQNF-P1|
-RQNF-P2|
-RQNF-P3|
-RQNF-P4|
-RQNF-P5|
+RQNF-L3| | | | | | | | | | | | | | | | | | | | X |
+RQNF-L4| | | | | | | | | | | | | | | X |
+RQNF-L5| X |
+RQNF-P1| | | | | | | | | | | | | | | | | | | | X |
+RQNF-P2| | | X |
+RQNF-P3| | | | | | | | | | | | | | | | | | | | X |
+RQNF-P4| | | | | X | 
+RQNF-P5| | | | X |
 RQNF-S1| | | | | X | 
 RQNF-S2| | | | X | 
 RQNF-S3| | | | X |
 RQNF-S4| | | | | | | | | X |
 RQNF-S5| | | | | | | | | | | | | | | | | | | | | X |
-RQNF-S6|
+RQNF-S6| | | | | | | | | | | | | | | | | | | | X |
