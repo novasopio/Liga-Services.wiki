@@ -202,28 +202,28 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-L5|UR-L6|UR-L7|UR-P1|UR-P2|UR-P3|UR-P4|UR-P5|UR-P6|UR-P6|UR-S1|UR-S2|UR-S3|UR-S4|UR-S5|UR-S6|UR-S7|UR-S8|UR-S9|
+|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-L5|UR-L6|UR-L7|UR-P1|UR-P2|UR-P3|UR-P4|UR-P5|UR-P6|UR-P7|UR-S1|UR-S2|UR-S3|UR-S4|UR-S5|UR-S6|UR-S7|UR-S8|UR-S9|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-RQF-L1| | | X | |
+RQF-L1| | | X | 
 RQF-L2| | | | | | | | | | | | | | | | | | X |
 RQF-P1| | | | | | | | | | | | | | | | | X |
 RQF-P2| | | | | | | | | | | | | | | | | X |
 RQF-S1| | | | | | | | | | | | | | | X |
 RQF-S2| | | | | | | | | | X |
 RQF-S3| | | | | | | | | | | | | | | | | | | X |
-RQNF-L1| | | | | X | 
-RQNF-L2| | | | | | | | | | | | | | | | | X |
+RQNF-L1| | | | | X | |||||X|||||||||||X|
+RQNF-L2| | X| | X| | | | | | | | | | | | | X |
 RQNF-L3| | | | | | | | | | | | | | | | | | | | X |
-RQNF-L4| | | | | | | | | | | | | | | X |
-RQNF-L5| X |
-RQNF-P1| | | | | | | | | | | | | | | | | | | | X |
-RQNF-P2| | | X |
-RQNF-P3| | | | | | | | | | | | | | | | | | | | X |
-RQNF-P4| | | | | X | 
-RQNF-P5| | | | X |
+RQNF-L4| | | | | X | | | | | | | | | | X |
+RQNF-L5| X ||||||||||X|
+RQNF-P1| | | X | | | | | | | | | | | | | X | | | | X |
+RQNF-P2| | | X | | | | | | | | | | | | | X | | | | X |
+RQNF-P3| | | X | | | | | | | | | | | | | X | | | | X |
+RQNF-P4| | | | | X |||||||||||||||||X|
+RQNF-P5| | | | X |||||||X|
 RQNF-S1| | | | | X | 
-RQNF-S2| | | | X | 
+RQNF-S2| | | | X | |||||||||X|||||||X|
 RQNF-S3| | | | X |
 RQNF-S4| | | | | | | | | X |
 RQNF-S5| | | | | | | | | | | | | | | | | | | | | X |
-RQNF-S6| | | | | | | | | | | | | | | | | | | | X |
+RQNF-S6| | | | | | | | | | | | | | | | X | | | | X |
