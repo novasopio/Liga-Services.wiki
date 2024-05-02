@@ -45,7 +45,7 @@
 
 > UR-L5 Como usuário visitante, quero fotos de serviços já feitos, para pré-avaliar a qualidade de serviço feita pelos prestadores da plataforma.
 
-> UR-L6 Como usuário, quero classificação de estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
+> UR-L6 Como usuário, quero classificação por estrelas dos prestadores de serviço, para escolher se quero contratar seu trabalho.
 
 > UR-P5 Como prestador de serviço, quero um calendário inteligente, para que sugira horários disponíveis com base na minha agenda e preferências.
 
@@ -177,15 +177,15 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 
 > RQNF-L5 Em caso de falha no sistema, o aplicativo deve recarregar em até 15s. [Desempenho]
 
-> RQNF-P1 O software deve incluir ferramentas de monitoramento de desempenho em tempo real, permitindo o acompanhamento do uso, identificando erros de desempenho e otimizando funcionalidades conforme necessário. [Desempenho]
+> RQNF-P1 O sistema deve ser capaz de gerar comprovantes de pagamento de forma automática. [Confiabilidade] 
 
-> RQNF-P2 O pagamento deve ser processado em até 1 minuto. [Desempenho]
+> RQNF-P2 O pagamento deve ser processado em até 2 minuto. [Desempenho]
 
-> RQNF-P3 O site deve ser acessível a usuários com diferentes habilidades e necessidades, aderindo a padrões de acessibilidade web, como WCAG (Web Content Accessibility Guidelines) [Usabilidade]
+> RQNF-P3 A transações financeiras realizadas pelo aplicativo devem ser criptografadas. [Segurança]
 
-> RQNF-P4 O aplicativo deve conter ferramenta de comunicação entre administradores e usuários [Funcionalidade]
+> RQNF-P4 O sistema deve ser capaz de processar e carregar fotos com resolução de pelo menos 12 megapixels. [Eficiência]
 
-> RQNF-P5 Deve ser implementado um sistema de backup e recuperação de dados seguro [Segurança]
+> RQNF-P5 O aplicativo deve conter um sistema de backup e recuperação de dados seguro. [Segurança]
 
 > RQNF-S1 Deve ser compatível em iOS e Android. [Portabilidade]
 
@@ -196,6 +196,8 @@ Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prest
 > RQNF-S4 O sistema deve ser capaz de recomendar serviços em até de 15 segundos. [Desempenho]
 
 > RQNF-S5 O aplicativo deve conter comando de voz. [Usabilidade]
+
+> RQNF-S6 O sistema precisa oferecer a opção de verificação em duas etapas durante o processo de pagamento. [Segurança]
 
 
 ## Matriz de Rastreabilidade 
@@ -224,3 +226,4 @@ RQNF-S2| | | | X |
 RQNF-S3| | | | X |
 RQNF-S4| | | | | | | | | X |
 RQNF-S5| | | | | | | | | | | | | | | | | | | | | X |
+RQNF-S6|
