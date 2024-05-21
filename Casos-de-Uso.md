@@ -4,7 +4,7 @@
 
 # Descrição dos casos de uso
 
-## UC-01 - Cadastro do cliente
+## UC01 - Cadastro do cliente
 
 > Requisito UR-P2: Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
 
