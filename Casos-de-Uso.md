@@ -1,35 +1,41 @@
+
+![Casos de uso drawio 2 ](https://github.com/novasopio/Laces-General-Services/assets/163161334/7f174478-ae7d-433c-9623-94c6adb2d50c)
+
+
+# Descrição dos casos de uso
+
+## UC-01 - Cadastro do cliente
+
+> Requisito UR-P2: Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
+
+
 |Campo| Descrição|
 |---|---|
-| Requisitos Relacionados | _Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente._ |
-| Descrição Detalhada     | _O que o detalhe significa e por que é útil_ |
-| Pré-Condições           | _O que precisa acontecer antes que o caso de uso possa ser executado._ |
-| Pós-Condição de Sucesso | _Qual deve ser a condição do sistema se o caso de uso for executado com sucesso._ |
-| Pós-Condição de Falha   | _Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso._ |
-| Atores Principais       | _Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso._ |
-| Atores Secundários      | _Atores que participam, mas não são os principais jogadores na execução de um caso de uso._ |
-| Gatilho                 | _Evento disparado por um ator que faz o caso de uso ser executado_ |
-| Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
+| Requisitos Relacionados | UR-P2
+| Descrição Detalhada     | O cliente solicita ao administrados criar uma nova conta no aplicativo. |
+| Pré-Condições           | Verificação da identidade do cliente.|
+| Pós-Condição de Sucesso | Uma nova conta é criada para o cliente. |
+| Pós-Condição de Falha   | O pedido para uma nova conta é rejeitado. |
+| Atores Principais       | Cliente. |
+| Atores Secundários      | Banco de dados dos clientes. |
+| Gatilho                 | O Cliente solicita ao sistema para criar um nova conta no aplicativo.|
+| Casos Incluídos         | UC02- Preferências de serviços gerais, UC03- Informações do imóvel e UC07- Verificação de identidade|
 
-**Fluxo Principal**
-_O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
-| Passo | Ação |
-|---|---|
-| 1 | Passo 1 |
-| 2 | Passo 2 |
-| 3 | Passo 3 |
-| 4 | Passo 4 |
-| 5 | Passo 5 |
-| 6 | Passo 6 |
-
-**Fluxo Alternativo**
-_Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
+### **Fluxo Principal**
 
 | Passo | Ação |
 |---|---|
-| X.1 | Passo X.1 |
-| X.2 | Passo X.2 |
-| X.3 | Passo X.3 |
-| Y.1 | Passo Y.1 |
-| Y.2 | Passo Y.2 |
-| Y.3 | Passo Y.3 |
+| 1 | O cliente solicita ao sistema para criar uma nova conta no aplicativo.|
+| 2 | O cliente insere suas credências inicias. |
+| 3 `inclui`: UC07- Verificação de identidade| Um e-mail de verificação é enviado ao cliente.  |
+| 4 `inclui`: UC02- Preferências de serviços gerais e UC03- Informações do imóvel | O cliente informa suas preferências de serviços e informações de seu imóvel.|
+| 5 | Uma nova conta é criada.|
+| 6 | Os dados do cliente são armazenados no Banco de Dados de Credenciais dos clientes.|
+
+### **Fluxo Alternativo**
+
+| Passo | Ação |
+|---|---|
+| 5.1 | A abertura para uma nova conta de usuário é rejeitada. |
+
