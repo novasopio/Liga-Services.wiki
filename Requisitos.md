@@ -5,7 +5,7 @@
 
 ### **Must Have**
 
-> UR-L1 Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro um prestador de serviços específico.
+> UR-L1 Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro de um prestador de serviços específico.
 
 > UR-L2 Como trabalhador, quero registra a conclusão do serviço no aplicativo, para trazer observações relevante sobre o trabalho realizado.
 
