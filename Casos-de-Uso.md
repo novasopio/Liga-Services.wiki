@@ -36,12 +36,11 @@
 
 | Passo | Ação |
 |---|---|
-| 5.1 | A abertura para uma nova conta de usuário é rejeitada. |
+| 5.1 | A abertura para uma nova conta de usuário é rejeitada.|
 
 
 
-
-UC04- Recomendações de serviços
+## UC04- Recomendações de serviços
 
 > Requisito UR-P2: Como cliente, quero recomendações de serviços com base no meu perfil para economizar tempo.
 
