@@ -16,7 +16,7 @@
 | Pós-Condição de Sucesso | Uma nova conta é criada para o cliente. |
 | Pós-Condição de Falha   | O pedido para uma nova conta é rejeitado. |
 | Atores Principais       | Cliente. |
-| Atores Secundários      | Banco de dados dos clientes. |
+| Atores Secundários      | Nenhum. |
 | Gatilho                 | O Cliente solicita ao sistema para criar um nova conta no aplicativo.|
 | Casos Incluídos         | UC02- Preferências de serviços gerais, UC03- Informações do imóvel e UC07- Verificação de identidade|
 
