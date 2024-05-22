@@ -19,7 +19,7 @@
 
 > UR-S2 Como usuário, quero ser notificado sobre a conclusão do serviço para que eu possa efetuar o restante do pagamento. 
 
-> UR-S3 Como trabalhador, quero escolher aceitar ou recusar o serviço solicitado, para controlar minha carga de trabalho diária. 
+> UR-S3 Como trabalhador, quero aceitar ou recusar o serviço solicitado, para controlar minha carga de trabalho diária. 
 
 ### **Should Have**
 
