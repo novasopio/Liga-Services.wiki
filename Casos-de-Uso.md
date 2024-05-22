@@ -11,7 +11,7 @@
 |Campo| Descrição|
 |---|---|
 | Requisitos Relacionados | Requisito - A1
-| Descrição Detalhada     | O cliente solicita ao administrados criar uma nova conta no aplicativo. |
+| Descrição Detalhada     | O cliente solicita ao administrador criar uma nova conta no aplicativo. |
 | Pré-Condições           | Verificação da identidade do cliente.|
 | Pós-Condição de Sucesso | Uma nova conta é criada para o cliente. |
 | Pós-Condição de Falha   | O pedido para uma nova conta é rejeitado. |
