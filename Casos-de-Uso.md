@@ -6,8 +6,6 @@
 
 ## UC01 - Cadastro do cliente
 
-> Requisito A1: O sistema irá criar o cadastro do cliente apenas se suas credencias forem confirmadas por e-mail e verificadas pelo Banco de Dados dos clientes.
-
 |Campo| Descrição|
 |---|---|
 | Requisitos Relacionados | Requisito - A1
