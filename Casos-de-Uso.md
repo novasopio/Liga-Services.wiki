@@ -1,4 +1,6 @@
 
+![Casos de uso2 0  drawio](https://github.com/novasopio/Laces-General-Services/assets/163161334/cf278558-9a75-411e-bb3c-deff896aea9c)
+
 
 # Descrição dos casos de uso
 
