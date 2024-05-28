@@ -8,7 +8,7 @@
 
 |Campo| Descrição|
 |---|---|
-| Requisitos Relacionados | 
+| Requisitos Relacionados | RQF-S4| 
 | Descrição Detalhada     | O cliente solicita ao administrador criar uma nova conta no aplicativo. |
 | Pré-Condições           | Verificação da identidade do cliente.|
 | Pós-Condição de Sucesso | Uma nova conta é criada para o cliente. |
