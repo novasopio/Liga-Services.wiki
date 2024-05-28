@@ -159,6 +159,19 @@ Pré-condição| Notificação de conclusão do serviço.
 Pós-condição| O pagamento é enviado ao trabalhador. 
 Efeitos colaterais| Feedbacks negativos podem prejudicar a reputação dos prestadores de serviço.
 
+**RQF-S4**| Cadastro do cliente
+-----------|--------------
+Função| Cadastrar o cliente no aplicativo.  
+Descrição| O cliente solicita ao administrador criar uma nova conta no aplicativo.
+Entradas| Nome, e-mail, senha, endereço, telefone, CPF, data de nascimento.
+Origem| Cliente.
+Saídas| Confirmação de cadastro, mensagem de boas-vindas.
+Destino| Banco de dados do sistema.
+Ação| O administrador coleta os dados fornecidos pelo cliente, verifica a completude e a correção das informações, e submete esses dados ao sistema para a criação da conta. Em seguida, o sistema valida e armazena as informações, confirmando o cadastro ao cliente. 
+Pré-condição| O cliente deve fornecer todas as informações obrigatórias.
+Pós-condição| O cliente terá uma conta ativa no sistema.
+Efeitos colaterais| Nenhum.
+
 ### Requisitos Não Funcionais
 
 > RQNF-L1 O software deve ser compatível com todas as telas de smartphones e notbooks de 2016 para frente. [Portabilidade]
