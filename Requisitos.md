@@ -62,7 +62,7 @@
 
 ### Requisitos funcionais
 
-**RQF-L1**| Parte do pagamento (50%)
+**RQF-L1**| Parte do pagamento (40%)
 -----------|--------------
 Função| Adiantar parte do pagamento do serviço ao trabalhador.
 Descrição| Para dar início ao serviço, o aplicativo cobra do cliente um adiantamento de parte do pagamento.
@@ -75,7 +75,7 @@ Pré-condição| Agendar um serviços.
 Pós-condição| Serviço realizado.
 Efeitos colaterais| Aplicativo indisponível ao contratante no momento do pagamento.
 
-**RQF-L2**| Reembolso de 50% do valor acordado
+**RQF-L2**| Reembolso de 40% do valor acordado
 -----------|--------------
 Função| Devolver o valor pago para o cliente
 Descrição| O aplicativo devolve o dinheiro pago para o solicitante em caso de comprovação de serviço mal feito.
@@ -116,7 +116,7 @@ Pós-condição| O cliente retorna para procurar outro prestador de serviço dis
 Efeitos colaterais| Falta de confiabilidade por parte do prestador de serviço. 
 
 
-**RQF-S1**| Agendamento de serviço
+**RQF-S1**| Serviço Agendado 
 -----------|--------------
 Função| Agendar um serviço com data e hora específica.
 Descrição| Reserva um horário, data, local e os detalhes do serviço a ser prestado. 
