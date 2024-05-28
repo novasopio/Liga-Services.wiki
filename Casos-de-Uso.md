@@ -158,12 +158,12 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |---|---|
 | Requisitos Relacionados |RQF-S3|
 | Descrição Detalhada     | Coletar dados dos serviços prestados para melhorar, aprimorar e estimular a qualidade do serviços. |
-| Pré-Condições           | _O que precisa acontecer antes que o caso de uso possa ser executado._ |
-| Pós-Condição de Sucesso | _Qual deve ser a condição do sistema se o caso de uso for executado com sucesso._ |
-| Pós-Condição de Falha   | _Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso._ |
-| Atores Principais       | _Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso._ |
-| Atores Secundários      | _Atores que participam, mas não são os principais jogadores na execução de um caso de uso._ |
-| Gatilho                 | _Evento disparado por um ator que faz o caso de uso ser executado_ |
+| Pré-Condições           | _O serviço deve ser terminado e o cliente deve querer realizar a avaliação._ |
+| Pós-Condição de Sucesso | _O sistema deve armazenar e contabilizar a avaliação do prestador, colocando-a em seu perfil junto com a média de avaliação dos últimos serviços._ |
+| Pós-Condição de Falha   | _Mostrar mensagem ao usuário “Estamos com instabilidade” e mostrar botão onde diz “avaliar mais tarde”._ |
+| Atores Principais       | _Cliente que irá avaliar e sistema que irá coletar o feedback._ |
+| Atores Secundários      | _Prestador de serviço que irá receber o feedback em sua conta após._ |
+| Gatilho                 | _Sistema envia bloco de texto onde diz “deseja avaliar o serviço prestado”_ |
 | Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
 
 **Fluxo Principal**
