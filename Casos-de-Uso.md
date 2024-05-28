@@ -118,8 +118,8 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 
 |Campo |Descrição|
 |---|---|
-| Requisitos Relacionados | _Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente._ |
-| Descrição Detalhada     | _O que o detalhe significa e por que é útil_ |
+| Requisitos Relacionados |RQF-S5|
+| Descrição Detalhada     | O prestador de serviço solicita ao administrador a criação de uma nova conta no aplicativo, fornecendo suas especialidades e informações pessoais.|
 | Pré-Condições           | _O que precisa acontecer antes que o caso de uso possa ser executado._ |
 | Pós-Condição de Sucesso | _Qual deve ser a condição do sistema se o caso de uso for executado com sucesso._ |
 | Pós-Condição de Falha   | _Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso._ |
