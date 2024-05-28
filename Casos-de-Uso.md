@@ -16,7 +16,7 @@
 | Atores Principais       | Cliente. |
 | Atores Secundários      | Nenhum. |
 | Gatilho                 | O Cliente solicita ao sistema para criar um nova conta no aplicativo.|
-| Casos Incluídos         | UC02- Preferências de serviços gerais, UC03- Informações do imóvel e UC07- Verificação de identidade|
+| Casos Incluídos         | UC02- Preferências de serviços gerais, UC03- Informações do imóvel e UC04- Verificação de identidade|
 
 
 ### **Fluxo Principal**
@@ -25,14 +25,16 @@
 |---|---|
 | 1 | O cliente solicita ao sistema para criar uma nova conta no aplicativo.|
 | 2 | O cliente insere suas credências inicias. |
-| 3 `inclui`: UC07- Verificação de identidade| Um e-mail de verificação é enviado ao cliente.  |
-| 4 `inclui`: UC02- Preferências de serviços gerais e UC03- Informações do imóvel | O cliente informa suas preferências de serviços e informações de seu imóvel.|
-| 5 | Uma nova conta é criada.|
-| 6 | Os dados do cliente são armazenados no Banco de Dados de Credenciais dos clientes.|
+| 3 `inclui`: UC04- Verificação de identidade| Um e-mail de verificação é enviado ao cliente.  |
+| 4 `inclui`: UC02- Preferências de serviços gerais | O cliente informa suas preferências de serviços.
+| 5 `inclui`: UC03- Informações do imóvel| Informações de seu imóvel -quartos, banheiro, varanda, etc.|
+| 6 | Uma nova conta é criada.|
+| 7 | Os dados do cliente são armazenados no Banco de Dados de Credenciais dos clientes.|
 
 ### **Fluxo Alternativo**
 
 | Passo | Ação |
 |---|---|
-| 5.1 | A abertura para uma nova conta de usuário é rejeitada.|
+| 3.1 | A verificação de identidade não é confirmada.|
+| 3.2 | Uma nova conta no aplicativo não é criada.| 
 
