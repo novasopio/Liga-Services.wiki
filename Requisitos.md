@@ -7,7 +7,7 @@
 
 > UR-L1 Como usuário solicitante, quero buscar trabalhadores por categoria de serviços, para facilitar o encontro de um prestador de serviços específico.
 
-> UR-L2 Como trabalhador, quero registra a conclusão do serviço no aplicativo, para trazer observações relevante sobre o trabalho realizado.
+> UR-L2 Como prestador, quero registrar a conclusão do serviço no aplicativo, para trazer observações relevantes sobre o trabalho realizado.
 
 > UR-P1 Como prestador de serviço, gostaria de ter a capacidade de fazer contrapropostas de valores e horários, para garantir flexibilidade tanto para o provedor quanto para o cliente.
 
