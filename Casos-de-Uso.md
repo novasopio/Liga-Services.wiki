@@ -36,7 +36,47 @@
 | Passo | Ação |
 |---|---|
 | 3.1 | A verificação de identidade não é confirmada.|
-| 3.2 | Uma nova conta no aplicativo não é criada.| 
+| 3.2 | Uma nova conta no aplicativo não é criada.|
+| 4.1 | O cliente não informa suas preferências.| 
+| 5.1 | O cliente não fornece detalhes do seu imóvel.|
+
+## UC14- Executar serviço solicitado
+
+|Campo| Descrição|
+|---|---|
+| Requisitos Relacionados |RQF-L3|
+| Descrição Detalhada     | O prestador de serviço irá executar um serviço solicitado pelo cliente conforme os detalhes especificados na solicitação. |
+| Pré-Condições           | Prestador de serviço aceitar o pedido solicitado. |
+| Pós-Condição de Sucesso | Serviço concluído. |
+| Pós-Condição de Falha   | Serviço atrasado ou mal executado. |
+| Atores Principais       | Prestador de serviços. |
+| Atores Secundários      | Cliente. |
+| Gatilho                 | Cliente solicitar um serviço. |
+| Casos Incluídos         | UC15-Conclusão de serviço e UC12- Agendar serviço.|
+
+**Fluxo Principal**
+
+| Passo | Ação |
+|---|---| 
+| 1 `inclui`: UC12- Agendar serviço| O cliente solicita um serviço ao aplicativo.|
+| 2 | O aplicativo busca os trabalhadores disponíveis.|
+| 3 | O aplicativo recomenda o trabalhador. |
+| 4 | O envia uma mensagem para o prestador de serviço.|
+| 5 | O prestador de serviço aceita o pedido.|
+| 6 | O trabalhador realiza o serviço na data e hora acordada. |
+| 7  `inclui`: UC15-Conclusão de serviço | O trabalhador conclui o serviço e realiza uma avaliação no aplicativo| 
+
+**Fluxo Alternativo**
+
+| Passo | Ação |
+|---|---|
+| 3.1 | O cliente não aceita os trabalhadores recomendados. |
+| 3.2 | Cliente retorna para escolher um prestador de serviço de sua preferência. |
+| 5.1 | O prestador de serviço recusa o pedido solicitado. |
+| 5.2 | O cliente retorna a buscar por outro prestador de serviço.|  
+| 6.1 | O trabalhador atrasa na execução do serviço.  |
+| 6.2 | O cliente fornecer uma avaliação negativa par ao aplicativo. |
+
 
 ## UC06- Serviço agendado 
 
