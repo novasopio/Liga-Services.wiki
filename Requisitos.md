@@ -19,7 +19,7 @@
 
 > UR-S2 Como usuário, quero ser notificado sobre a conclusão do serviço para que eu possa efetuar o restante do pagamento. 
 
-> UR-S3 Como trabalhador, quero aceitar ou recusar o serviço solicitado, para controlar minha carga de trabalho diária. 
+> UR-S3 Como prestador de serviços, quero aceitar ou recusar o serviço solicitado, para controlar minha carga de trabalho diária. 
 
 ### **Should Have**
 
@@ -27,7 +27,7 @@
 
 > UR-L4 Como prestador de serviço, quero um chat de conversas para que eu possa informar atualizações sobre o progresso do serviço. 
 
-> UR-P4 Como trabalhador, gostaria de ter a funcionalidade de mapas integrada ao aplicativo, para facilitar o deslocamento até os clientes.
+> UR-P4 Como prestador de serviço, gostaria de ter a funcionalidade de mapas integrada ao aplicativo, para facilitar o deslocamento até os clientes.
 
 > UR-S4 Como cliente, quero reembolso de 50% do pagamento caso o serviço seja mal executado, para assegurar a qualidade dos serviços prestados.
 
