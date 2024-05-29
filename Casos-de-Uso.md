@@ -171,8 +171,8 @@ _O local para descrever cada um dos passos importantes na execução normal de u
 
 | Passo | Ação |
 |---|---|
-| 1 | Passo 1 |
-| 2 | Passo 2 |
+| 1 | Sistema envia notificação de envio finalizado |
+| 2 | Cliente recebe box de "deseja a |
 | 3 | Passo 3 |
 | 4 | Passo 4 |
 | 5 | Passo 5 |
