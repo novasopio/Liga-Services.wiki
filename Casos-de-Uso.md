@@ -212,19 +212,18 @@ _O local para descrever cada um dos passos importantes na execução normal de u
 
 | Passo | Ação |
 |---|---|
-| 1 | Sistema envia notificação de envio finalizado |
-| 2 | Cliente recebe box de "deseja a |
-| 3 | Passo 3 |
-| 4 | Passo 4 |
-| 5 | Passo 5 |
-| 6 | Passo 6 |
+| 1 | Sistema envia notificação de serviço finalizado |
+| 2 | Cliente recebe box de "deseja avaliar o serviço?" |
+| 3 | Cliente faz a avaliação |
+| 4 | Sistema armazena avaliação no banco de dados|
+| 5 | Avaliações e médias vão para o perfil do prestador |
 
 **Fluxo Alternativo**
 _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| X.1 | Passo X.1 |
+| .1 | Passo X.1 |
 | X.2 | Passo X.2 |
 | X.3 | Passo X.3 |
 | Y.1 | Passo Y.1 |
