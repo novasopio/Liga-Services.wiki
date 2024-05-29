@@ -128,6 +128,19 @@ Pré-condição| Solicitação de serviço emitida.
 Pós-condição| O cliente retorna para procurar outro prestador de serviço disponível.
 Efeitos colaterais| Falta de confiabilidade por parte do prestador de serviço. 
 
+**RQF-P3**| Recomendações de serviços
+-----------|--------------
+Função| Recomendar serviços gerais.
+Descrição| Recomendar um serviço conforme a preferência do cliente.
+Entradas| Preferências do cliente, histórico de serviços solicitados anteriormente, localização atual.
+Origem| Banco de dados do sistema e perfil do cliente.
+Saídas| Lista de serviços recomendados.
+Destino| Interface do aplicativo para o cliente e notificações para o cliente.
+Ação| O sistema analisa as preferências e o histórico do cliente para gerar uma lista de serviços recomendados. Essas recomendações são enviadas para a interface do aplicativo do cliente e notificação.
+Pré-condição| O cliente deve ter um perfil no aplicativo.
+Pós-condição| O cliente recebe uma lista de serviços recomendados.
+Efeitos colaterais| As recomendações podem não ser precisas se os dados do cliente estiverem incompletos.
+
 
 **RQF-S1**| Serviço Agendado 
 -----------|--------------
