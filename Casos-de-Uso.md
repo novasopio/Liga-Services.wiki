@@ -23,11 +23,11 @@
 
 | Passo | Ação |
 |---|---|
-| 1 | O cliente solicita ao sistema para criar uma nova conta no aplicativo.|
+| 1 | O cliente solicita ao sistema para criar uma nova conta no aplicativo. |
 | 2 | O cliente insere suas credências inicias. |
 | 3 `inclui`: UC04- Verificação de identidade| Um e-mail de verificação é enviado ao cliente.  |
 | 4 `inclui`: UC02- Preferências de serviços gerais | O cliente informa suas preferências de serviços.
-| 5 `inclui`: UC03- Informações do imóvel| Informações de seu imóvel -quartos, banheiro, varanda, etc.|
+| 5 `inclui`: UC03- Informações do imóvel| Informações de seu imóvel -quartos, banheiro, varanda, etc. |
 | 6 | Uma nova conta é criada.|
 | 7 | Os dados do cliente são armazenados no Banco de Dados de Credenciais dos clientes.|
 
@@ -119,26 +119,26 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |Campo |Descrição|
 |---|---|
 | Requisitos Relacionados |RQF-S5|
-| Descrição Detalhada     | O prestador de serviço solicita ao administrador a criação de uma nova conta no aplicativo, fornecendo suas especialidades e informações pessoais.|
-| Pré-Condições           | _O que precisa acontecer antes que o caso de uso possa ser executado._ |
-| Pós-Condição de Sucesso | _Qual deve ser a condição do sistema se o caso de uso for executado com sucesso._ |
-| Pós-Condição de Falha   | _Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso._ |
-| Atores Principais       | _Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso._ |
-| Atores Secundários      | _Atores que participam, mas não são os principais jogadores na execução de um caso de uso._ |
-| Gatilho                 | _Evento disparado por um ator que faz o caso de uso ser executado_ |
-| Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
+| Descrição Detalhada     | O prestador de serviço solicita ao administrador a criação de uma nova conta no aplicativo, fornecendo suas especialidades e informações pessoais. |
+| Pré-Condições           | Verifica identidade do prestador. |
+| Pós-Condição de Sucesso | Uma nova conta para o prestador de serviços é criada. |
+| Pós-Condição de Falha   | Pedido de criação de conta para prestador é negado. |
+| Atores Principais       | Prestador de Serviço. |
+| Atores Secundários      | Nenhum. |
+| Gatilho                 | O Prestador de Serviço solicita ao sistema para criar uma nova conta no aplicativo. |
+| Casos Incluídos         | UC04- Verificação de identidade |
 
 **Fluxo Principal**
 _O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
 | Passo | Ação |
 |---|---|
-| 1 | Passo 1 |
-| 2 | Passo 2 |
-| 3 | Passo 3 |
-| 4 | Passo 4 |
-| 5 | Passo 5 |
-| 6 | Passo 6 |
+| 1 | O prestador solicita ao sistema a criação da nova conta no aplicativo. |
+| 2 | O prestador insere suas credências iniciais|
+| 3 `inclui`: UC04- Verificação de identidade | Um e-mail de verificação é enviado ao prestador. |
+| 4 `inclui`: UC0- | Passo 4 |
+| 5 `inclui`: UC0- | Passo 5 |
+| 6 `inclui`: UC0- | Passo 6 |
 
 **Fluxo Alternativo**
 _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
