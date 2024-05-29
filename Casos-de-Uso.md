@@ -40,6 +40,7 @@
 | 4.1 | O cliente não informa suas preferências.| 
 | 5.1 | O cliente não fornece detalhes do seu imóvel.|
 
+
 ## UC14- Executar serviço solicitado
 
 |Campo| Descrição|
