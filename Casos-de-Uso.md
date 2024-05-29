@@ -59,7 +59,7 @@
 
 | Passo | Ação |
 |---|---| 
-| 1 `inclui`: UC12- Agendar serviço| O cliente solicita um serviço ao aplicativo.|
+| 1 `estende`: UC12- Agendar serviço| O cliente solicita um serviço ao aplicativo.|
 | 2 | O aplicativo busca os trabalhadores disponíveis.|
 | 3 | O aplicativo recomenda o trabalhador. |
 | 4 | O envia uma mensagem para o prestador de serviço.|
