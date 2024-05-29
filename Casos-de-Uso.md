@@ -29,7 +29,7 @@
 | 4 `inclui`: UC02- Preferências de serviços gerais | O cliente informa suas preferências de serviços.
 | 5 `inclui`: UC03- Informações do imóvel| Informações de seu imóvel -quartos, banheiro, varanda, etc. |
 | 6 | Uma nova conta é criada.|
-| 7 | Os dados do cliente são armazenados no Banco de Dados de Credenciais dos clientes.|
+| 7 | Os dados do cliente são armazenados no Banco de Dados de Credenciais.|
 
 ### **Fluxo Alternativo**
 
@@ -161,37 +161,33 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |---|---|
 | Requisitos Relacionados |RQF-S5|
 | Descrição Detalhada     | O prestador de serviço solicita ao administrador a criação de uma nova conta no aplicativo, fornecendo suas especialidades e informações pessoais. |
-| Pré-Condições           | Verifica identidade do prestador. |
+| Pré-Condições           | Prestador de serviço solicita criar uma conta. |
 | Pós-Condição de Sucesso | Uma nova conta para o prestador de serviços é criada. |
 | Pós-Condição de Falha   | Pedido de criação de conta para prestador é negado. |
 | Atores Principais       | Prestador de Serviço. |
 | Atores Secundários      | Nenhum. |
 | Gatilho                 | O Prestador de Serviço solicita ao sistema para criar uma nova conta no aplicativo. |
-| Casos Incluídos         | UC04- Verificação de identidade |
+| Casos Incluídos         | UC20- Informações de especialidades e UC04- Verificação de identidade |
 
 **Fluxo Principal**
-_O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
 | Passo | Ação |
 |---|---|
 | 1 | O prestador solicita ao sistema a criação da nova conta no aplicativo. |
 | 2 | O prestador insere suas credências iniciais|
-| 3 `inclui`: UC04- Verificação de identidade | Um e-mail de verificação é enviado ao prestador. |
-| 4 `inclui`: UC0- | Passo 4 |
-| 5 `inclui`: UC0- | Passo 5 |
-| 6 `inclui`: UC0- | Passo 6 |
+| 3 `inclui`: UC20 -Informações de especialidades  | O trabalhador informa suas especialidades e as comprova.|
+| 4 `inclui`: UC04- Verificação de identidade | Um e-mail de verificação é enviado ao prestador. |
+| 5 | Uma nova conta é criada.|
+| 6 | Os dados do trabalhador são armazenados no Banco de Dados de Credenciais.|
 
 **Fluxo Alternativo**
-_Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| X.1 | Passo X.1 |
-| X.2 | Passo X.2 |
-| X.3 | Passo X.3 |
-| Y.1 | Passo Y.1 |
-| Y.2 | Passo Y.2 |
-| Y.3 | Passo Y.3 |
+| 3.1 | A comprovação de suas especialidades é negada.|
+| 4.1 | A verificação de identidade não é confirmada.|
+| 4.2 | Uma nova conta no aplicativo não é criada.|
+
 
 ## UC17- Avaliação e Feedback
 
@@ -199,30 +195,27 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |---|---|
 | Requisitos Relacionados |RQF-S3|
 | Descrição Detalhada     | Coletar dados dos serviços prestados para melhorar, aprimorar e estimular a qualidade do serviços. |
-| Pré-Condições           | O serviço deve ser terminado e o cliente deve querer realizar a avaliação. |
-| Pós-Condição de Sucesso | O sistema deve armazenar e contabilizar a avaliação do prestador, colocando-a em seu perfil junto com a média de avaliação dos últimos serviços |
-| Pós-Condição de Falha   | Mostrar mostrar botão onde diz “avaliar mais tarde”. |
-| Atores Principais       | Cliente que irá avaliar e sistema que irá coletar o feedback.|
-| Atores Secundários      | Prestador de serviço que irá receber o feedback em sua conta após. |
-| Gatilho                 | Sistema envia bloco de texto onde diz “deseja avaliar o serviço prestado”.|
-| Casos Incluídos         | Outros casos de uso mencionados neste caso. |
+| Pré-Condições           | Serviço concluído. |
+| Pós-Condição de Sucesso | Feedback armazenado no sistema. |
+| Pós-Condição de Falha   | O sistema não registra o feedback. |
+| Atores Principais       | Cliente.|
+| Atores Secundários      | Prestador de serviço. |
+| Gatilho                 | Notificação de serviço concluído.|
+| Casos Incluídos         | UC15- Conclusão de serviço. |
 
 **Fluxo Principal**
 
 | Passo | Ação |
 |---|---|
-| 1 | Sistema envia notificação de serviço finalizado. |
-| 2 | Cliente recebe box de "deseja avaliar o serviço?". |
-| 3 | Cliente faz a avaliação. |
-| 4 | Sistema armazena avaliação no banco de dados.|
-| 5 | Avaliações e médias vão para o perfil do prestador. |
+| 1 `estende`: UC15- Conclusão de serviço.   | O sistema envia notificação de serviço finalizado. |
+| 2 | O cliente recebe box de "deseja avaliar o serviço?". |
+| 3 | O cliente realiza a avaliação. |
+| 4 | O sistema armazena avaliação no banco de dados.|
+| 5 | As avaliações serão enviadas para o perfil do prestador de serviços. |
 
 **Fluxo Alternativo**
 
 | Passo | Ação |
 |---|---|
-| 4.1 | Avaliação não é armazenada no banco de dados. |
-| 4.2 | Box com a mensagem "avaliar depois". |
-| 4.3 | Enviar mensagem lembrando da avaliação. |
-| 5.1 | Sistema não envia avaliação e média para o perfil do prestador. |
-| 5.2 | A média não é afetada. |
+| 1.1 | O trabalhador não informa ao sistema sobre a conclusão do serviço.|
+| 1.2 |O cliente não realiza o feedback.|
