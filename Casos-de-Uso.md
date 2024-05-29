@@ -79,6 +79,7 @@
 | 6.2 | O cliente fornecer uma avaliação negativa par ao aplicativo. |
 
 
+
 ## UC06- Serviço agendado 
 
 |Campo| Descrição|
@@ -123,35 +124,36 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |---|---|
 | Requisitos Relacionados | RQF-S2 |
 | Descrição Detalhada     | Agendar um serviço de necessidade imediata de assistência ou realização de uma tarefa que não pode esperar. |
-| Pré-Condições           | _O cliente deve solicitar serviço urgente, junto as informações e local do ocorrido._ |
-| Pós-Condição de Sucesso | _Envio do "sinal de pagamento" para o prestador de serviço._ |
-| Pós-Condição de Falha   | _Reembolso ao cliente._ |
-| Atores Principais       | _Cliente ao solicitar serviço e sistema ao procurar prestador._ |
-| Atores Secundários      | _Prestador de serviço._ |
-| Gatilho                 | _Solicitação de serviço urgente_ |
-| Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
+| Pré-Condições           | O cliente deve solicitar serviço urgente, junto as informações e local do ocorrido. |
+| Pós-Condição de Sucesso | Envio do "sinal de pagamento" para o prestador de serviço. |
+| Pós-Condição de Falha   | Reembolso ao cliente. |
+| Atores Principais       | Cliente.|
+| Atores Secundários      | Prestador de serviço. |
+| Gatilho                 | Solicitação de serviço urgente.|
+| Casos Incluídos         | UC05- Recomendações de serviços e UC08- Notificação de urgência.|
 
 **Fluxo Principal**
-_O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
 | Passo | Ação |
 |---|---|
-| 1 | O cliente solicita um serviço urgente |
-| 2 | O sistema mostra aos prestadores de serviço a região e qual o serviço a ser realizado  |
-| 3 | O prestador aceita o serviço solicitado  |
-| 4 | O sistema notifica o cliente referente a parte do pagamento adiantado |
-| 5 | O cliente realiza a parte do pagamento adiantado |
-| 6 | O prestador vai até o local para realização do serviço |
+| 1 `estende`: UC05- Recomendações de serviços | O cliente solicita um serviço urgente. |
+| 2 | O sistema mostra aos prestadores de serviço disponíveis. |
+| 3 `inclui`: UC08- Notificação de urgência| O trabalhador recebe uma notificação de urgência. |
+| 4 | O prestador aceita o serviço solicitado. |
+| 5 | O sistema notifica o cliente referente a parte do pagamento adiantado. |
+| 6 | O cliente realiza a parte do pagamento adiantado.|
+| 7 | O prestador vai até o local para realização do serviço. |
+| 8 | O serviço é realizado com sucesso. | 
 
 **Fluxo Alternativo**
-_Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| 5.1 | Cliente não realiza parte do pagamento adiantado |
-| 5.2 | Solicitação é cancelada e o cliente pode realizar outra |
-| 6.1 | O prestador não vai até o local do serviço |
-| 6.2 | O valor é reembolsado ao cliente e retirado da conta do prestador |
+| 6.1 | Cliente não realiza parte do pagamento adiantado. |
+| 6.2 | A solicitação de serviço é cancelada. |
+| 6.3 | O cliente retorna para o menu de recomendações.|
+| 7.1 | O prestador não vai até o local do serviço. |
+| 7.2 | O sinal de pagamento é reembolsado ao cliente. |
 
 ## UC19 - Cadastro do prestador de serviço 
 
@@ -197,32 +199,30 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 |---|---|
 | Requisitos Relacionados |RQF-S3|
 | Descrição Detalhada     | Coletar dados dos serviços prestados para melhorar, aprimorar e estimular a qualidade do serviços. |
-| Pré-Condições           | _O serviço deve ser terminado e o cliente deve querer realizar a avaliação._ |
-| Pós-Condição de Sucesso | _O sistema deve armazenar e contabilizar a avaliação do prestador, colocando-a em seu perfil junto com a média de avaliação dos últimos serviços._ |
-| Pós-Condição de Falha   | _Mostrar mostrar botão onde diz “avaliar mais tarde”._ |
-| Atores Principais       | _Cliente que irá avaliar e sistema que irá coletar o feedback._ |
-| Atores Secundários      | _Prestador de serviço que irá receber o feedback em sua conta após._ |
-| Gatilho                 | _Sistema envia bloco de texto onde diz “deseja avaliar o serviço prestado”_ |
-| Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
+| Pré-Condições           | O serviço deve ser terminado e o cliente deve querer realizar a avaliação. |
+| Pós-Condição de Sucesso | O sistema deve armazenar e contabilizar a avaliação do prestador, colocando-a em seu perfil junto com a média de avaliação dos últimos serviços |
+| Pós-Condição de Falha   | Mostrar mostrar botão onde diz “avaliar mais tarde”. |
+| Atores Principais       | Cliente que irá avaliar e sistema que irá coletar o feedback.|
+| Atores Secundários      | Prestador de serviço que irá receber o feedback em sua conta após. |
+| Gatilho                 | Sistema envia bloco de texto onde diz “deseja avaliar o serviço prestado”.|
+| Casos Incluídos         | Outros casos de uso mencionados neste caso. |
 
 **Fluxo Principal**
-_O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
 | Passo | Ação |
 |---|---|
-| 1 | Sistema envia notificação de serviço finalizado |
-| 2 | Cliente recebe box de "deseja avaliar o serviço?" |
-| 3 | Cliente faz a avaliação |
-| 4 | Sistema armazena avaliação no banco de dados|
-| 5 | Avaliações e médias vão para o perfil do prestador |
+| 1 | Sistema envia notificação de serviço finalizado. |
+| 2 | Cliente recebe box de "deseja avaliar o serviço?". |
+| 3 | Cliente faz a avaliação. |
+| 4 | Sistema armazena avaliação no banco de dados.|
+| 5 | Avaliações e médias vão para o perfil do prestador. |
 
 **Fluxo Alternativo**
-_Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| 4.1 | Avaliação não é armazenada no banco de dados |
-| 4.2 | Box com a mensagem "avaliar depois" |
-| 4.3 | Enviar mensagem lembrando da avaliação |
-| 5.1 | Sistema não envia avaliação e média para o perfil do prestador |
-| 5.2 | A média não é afetada |
+| 4.1 | Avaliação não é armazenada no banco de dados. |
+| 4.2 | Box com a mensagem "avaliar depois". |
+| 4.3 | Enviar mensagem lembrando da avaliação. |
+| 5.1 | Sistema não envia avaliação e média para o perfil do prestador. |
+| 5.2 | A média não é afetada. |
