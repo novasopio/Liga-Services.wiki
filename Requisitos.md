@@ -88,6 +88,19 @@ Pré-condição| Conclusão do serviço.
 Pós-condição| Reembolso emitido para o cliente.
 Efeitos colaterais| O processo de aprovação do estorno pode demorar de 1 a 2 dias úteis.
 
+**RQF-L3**| Executar serviço solicitado
+-----------|--------------
+Função| Executar um serviço solicitado pelo cliente.
+Descrição| O prestador de serviço irá executar um serviço solicitado pelo cliente conforme os detalhes especificados na solicitação. 
+Entradas| Notificação de serviço solicitado, detalhes do serviço, localização do cliente, data e hora agendadas, ferramentas e materiais necessários.
+Origem| Sistema de notificação do aplicativo, cliente, agenda do prestador de serviço.
+Saídas| Confirmação de serviço iniciado, atualização de status do serviço, notificação de serviço concluído, feedback do cliente.
+Destino| Banco de dados do sistema, interface do aplicativo para o cliente e prestador de serviço, sistema de feedback.
+Ação| O prestador de serviço recebe a notificação do serviço solicitado, verifica os detalhes do serviço e se prepara com as ferramentas e materiais necessários, vai até a localização do cliente na data e hora agendadas para executa o serviço. Atualiza o status no sistema para "em andamento" e após concluir o serviço, muda o status para "concluído" e solicita o feedback do cliente.
+Pré-condição| O cliente deve ter solicitado um serviço.
+Pós-condição| O serviço será marcado como concluído no sistema, notificado da conclusão e o feedback do cliente.
+Efeitos colaterais| Atrasos na execução do serviço, falhas na comunicação e tempo de execução do serviço.
+
 
 **RQF-P1**| Confirmação de solicitação de serviço
 -----------|--------------
