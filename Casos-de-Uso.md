@@ -86,13 +86,13 @@
 |---|---|
 | Requisitos Relacionados | RQF-S1 |
 | Descrição Detalhada     | Reserva um horário, data, local e os detalhes do serviço a ser prestado. |
-| Pré-Condições           | _O que precisa acontecer antes que o caso de uso possa ser executado._ |
-| Pós-Condição de Sucesso | _Qual deve ser a condição do sistema se o caso de uso for executado com sucesso._ |
-| Pós-Condição de Falha   | _Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso._ |
-| Atores Principais       | _Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso._ |
-| Atores Secundários      | _Atores que participam, mas não são os principais jogadores na execução de um caso de uso._ |
-| Gatilho                 | _Evento disparado por um ator que faz o caso de uso ser executado_ |
-| Casos Incluídos         | _Outros casos de uso mencionados neste caso_ |
+| Pré-Condições           | Cliente solicita "Serviço Agendado" ao sistema que verifica disponibilidade dos serviços em tempo real. |
+| Pós-Condição de Sucesso | É feita cobrança de sinal de 40% do valor do serviço agendado. |
+| Pós-Condição de Falha   | Reembolso. |
+| Atores Principais       | Cliente. |
+| Atores Secundários      | Prestador de Serviço. |
+| Gatilho                 | Cliente solicitar serviço agendado. |
+| Casos Incluídos         | UC05-Recomendaçoes de serviço e UC12-Agendar serviço. |
 
 **Fluxo Principal**
 _O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
@@ -129,8 +129,8 @@ _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Princip
 | Pós-Condição de Falha   | Reembolso ao cliente. |
 | Atores Principais       | Cliente.|
 | Atores Secundários      | Prestador de serviço. |
-| Gatilho                 | Solicitação de serviço urgente.|
-| Casos Incluídos         | UC05- Recomendações de serviços e UC08- Notificação de urgência.|
+| Gatilho                 | Solicitação de serviço urgente. |
+| Casos Incluídos         | UC05- Recomendações de serviços e UC08- Notificação de urgência. |
 
 **Fluxo Principal**
 
