@@ -86,36 +86,37 @@
 |---|---|
 | Requisitos Relacionados | RQF-S1 |
 | Descrição Detalhada     | Reserva um horário, data, local e os detalhes do serviço a ser prestado. |
-| Pré-Condições           | Cliente solicita "Serviço Agendado" ao sistema que verifica disponibilidade dos serviços em tempo real. |
-| Pós-Condição de Sucesso | É feita cobrança de sinal de 40% do valor do serviço agendado. |
+| Pré-Condições           | Cliente solicita agendar um serviço. |
+| Pós-Condição de Sucesso | Cobrança de sinal de 40% do valor do acordado. |
 | Pós-Condição de Falha   | Reembolso. |
 | Atores Principais       | Cliente. |
 | Atores Secundários      | Prestador de Serviço. |
 | Gatilho                 | Cliente solicitar serviço agendado. |
-| Casos Incluídos         | UC05-Recomendaçoes de serviço e UC12-Agendar serviço. |
+| Casos Incluídos         | UC05-Recomendaçoes de serviço, UC09- Selecionar dados e hora. |
 
 **Fluxo Principal**
-_O local para descrever cada um dos passos importantes na execução normal de um caso de uso._
 
 | Passo | Ação |
 |---|---|
-| 1: UC12- Agenda serviço | O cliente solicita um serviço agendado. |
-| 2: UC05- Recomendações de serviços | O sistema recomenda prestadores de serviço conforme disponibilidade e recomendações. |
-| 3 | Cliente seleciona prestador e agenda data e horário. |
-| 4 `estende`: UC11- Pagamento adiantado (40%) | É feita cobrança de 40% do pagamento adiantado ao cliente. |
+| 1 | O cliente solicita um serviço agendado. |
+| 2  `estende`: UC05- Recomendações de serviços | O sistema recomenda prestadores de serviço conforme disponibilidade e recomendações. |
+| 3  `inclui`:  UC09- Selecionar dados e hora| Cliente seleciona prestador e agenda data e horário. |
+| 4 | É feita cobrança de 40% do pagamento adiantado ao cliente. |
 | 5 | Pagamento adiantado é realizado. |
-| 6 | Sistema notifica prestador referente ao pagamento adiantado. |
+| 6 | Sistema notifica o prestador de serviço referente ao pagamento adiantado. |
 | 7 | O prestador vai até o local para realização do serviço. |
 | 8 | O serviço é realizado com sucesso. |
 
 **Fluxo Alternativo**
-_Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| 5.1 | Cliente não realiza pagamento adiantado. |
+| 2.1 | O cliente não aceita nenhuma das recomendações do sistema.|
+| 2.2 | O cliente retorna a procurar um prestador de serviço de sua preferência.|
+| 3.1 | O prestador de serviço não está disponível para o dia e  hora que o cliente solicita. | 
+| 3.3 | O cliente retorna a procurar um prestador de serviço disponível. | 
+| 5.1 | O cliente não realiza pagamento adiantado. |
 | 5.2 | A solicitação de serviço é cancelada. |
-| 6.1 | Prestador é notificado sobre cancelamento por falta de pagamento do adiantamento. |
 | 7.1 | O prestador não vai até o local do serviço. |
 | 7.2 | O sinal de pagamento é reembolsado ao cliente. |
 
