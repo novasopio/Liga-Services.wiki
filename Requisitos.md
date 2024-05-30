@@ -21,6 +21,11 @@
 
 > UR-S3 Como prestador de serviços, quero aceitar ou recusar o serviço solicitado, para controlar minha carga de trabalho diária. 
 
+> UR-L8 Como usuário, quero criar um perfil com informações pessoais, habilidades e experiência para que eu possa oferecer meus serviços de forma mais eficiente. 
+
+> UR-P8 Como cliente, desejo criar um perfil com minhas preferências de serviço, para contratar os mesmos de forma mais eficiente e personalizada.
+
+
 ### **Should Have**
 
 > UR-L3 Como prestador de serviço, desejo receber adiantamento da remuneração do serviço solicitado para garantir que não serei prejudicado por falta de pagamento.
@@ -29,7 +34,7 @@
 
 > UR-P4 Como prestador de serviço, gostaria de ter a funcionalidade de mapas integrada ao aplicativo, para facilitar o deslocamento até os clientes.
 
-> UR-S4 Como cliente, quero reembolso de 50% do pagamento caso o serviço seja mal executado, para assegurar a qualidade dos serviços prestados.
+> UR-S4 Como cliente, quero reembolso de 40% do pagamento caso o serviço seja mal executado, para assegurar a qualidade dos serviços prestados.
 
 > UR-S5 Como cliente, quero realizar um feedback do serviço realizado, para contribuir com o crescimento do aplicativo. 
 
@@ -248,19 +253,19 @@ Efeitos colaterais| Nenhum.
 
 ## Matriz de Rastreabilidade 
 
-|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-L5|UR-L6|UR-L7|UR-P1|UR-P2|UR-P3|UR-P4|UR-P5|UR-P6|UR-P7|UR-S1|UR-S2|UR-S3|UR-S4|UR-S5|UR-S6|UR-S7|UR-S8|UR-S9|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|     |UR-L1|UR-L2|UR-L3|UR-L4|UR-L5|UR-L6|UR-L7|UR-L8|UR-P1|UR-P2|UR-P3|UR-P4|UR-P5|UR-P6|UR-P7|UR-P8|UR-S1|UR-S2|UR-S3|UR-S4|UR-S5|UR-S6|UR-S7|UR-S8|UR-S9|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 RQF-L1| | | X | 
 RQF-L2| | | | | | | | | | | | | | | | | | X |
-RQF-L3| 
+RQF-L3||||||||||||||||||| X |
 RQF-P1| | | | | | | | | | | | | | | | | X |
 RQF-P2| | | | | | | | | | | | | | | | | X |
-RQF-P3| 
+RQF-P3| X ||||||||| X| 
 RQF-S1| | | | | | | | | | | | | | | X |
 RQF-S2| | | | | | | | | | X |
 RQF-S3| | | | | | | | | | | | | | | | | | | X |
-RQF-S4|
-RQF-S5|
+RQF-S4|||||||||||||||| X |
+RQF-S5|||||||| X | 
 RQNF-L1| | | | | X | |||||X|||||||||||X|
 RQNF-L2| | X| | X| | | | | | | | | | | | | X |
 RQNF-L3| | | | | | | | | | | | | | | | | | | | X |
