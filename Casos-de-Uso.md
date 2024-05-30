@@ -99,24 +99,25 @@ _O local para descrever cada um dos passos importantes na execução normal de u
 
 | Passo | Ação |
 |---|---|
-| 1 | Passo 1 |
-| 2 | Passo 2 |
-| 3 | Passo 3 |
-| 4 | Passo 4 |
-| 5 | Passo 5 |
-| 6 | Passo 6 |
+| 1: UC12- Agenda serviço | O cliente solicita um serviço agendado. |
+| 2: UC05- Recomendações de serviços | O sistema recomenda prestadores de serviço conforme disponibilidade e recomendações. |
+| 3 | Cliente seleciona prestador e agenda data e horário. |
+| 4 `estende`: UC11- Pagamento adiantado (40%) | É feita cobrança de 40% do pagamento adiantado ao cliente. |
+| 5 | Pagamento adiantado é realizado. |
+| 6 | Sistema notifica prestador referente ao pagamento adiantado. |
+| 7 | O prestador vai até o local para realização do serviço. |
+| 8 | O serviço é realizado com sucesso. |
 
 **Fluxo Alternativo**
 _Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal._
 
 | Passo | Ação |
 |---|---|
-| X.1 | Passo X.1 |
-| X.2 | Passo X.2 |
-| X.3 | Passo X.3 |
-| Y.1 | Passo Y.1 |
-| Y.2 | Passo Y.2 |
-| Y.3 | Passo Y.3 |
+| 5.1 | Cliente não realiza pagamento adiantado. |
+| 5.2 | A solicitação de serviço é cancelada. |
+| 6.1 | Prestador é notificado sobre cancelamento por falta de pagamento do adiantamento. |
+| 7.1 | O prestador não vai até o local do serviço. |
+| 7.2 | O sinal de pagamento é reembolsado ao cliente. |
 
 ## UC07 -Serviço Urgente
 
