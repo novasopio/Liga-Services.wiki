@@ -34,7 +34,7 @@
 
 > UR-P4 Como prestador de serviço, gostaria de ter a funcionalidade de mapas integrada ao aplicativo, para facilitar o deslocamento até os clientes.
 
-> UR-S4 Como cliente, quero reembolso de 40% do pagamento caso o serviço seja mal executado, para assegurar a qualidade dos serviços prestados.
+> UR-S4 Como cliente, quero reembolso de 30% do pagamento caso o serviço seja mal executado, para assegurar a qualidade dos serviços prestados.
 
 > UR-S5 Como cliente, quero realizar um feedback do serviço realizado, para contribuir com o crescimento do aplicativo. 
 
@@ -67,7 +67,7 @@
 
 ### Requisitos funcionais
 
-**RQF-L1**| Parte do pagamento (40%)
+**RQF-L1**| Parte do pagamento (30%)
 -----------|--------------
 Função| Adiantar parte do pagamento do serviço ao trabalhador.
 Descrição| Para dar início ao serviço, o aplicativo cobra do cliente um adiantamento de parte do pagamento.
@@ -80,7 +80,7 @@ Pré-condição| Agendar um serviços.
 Pós-condição| Serviço realizado.
 Efeitos colaterais| Aplicativo indisponível ao contratante no momento do pagamento.
 
-**RQF-L2**| Reembolso de 40% do valor acordado
+**RQF-L2**| Reembolso de 30% do valor acordado
 -----------|--------------
 Função| Devolver o valor pago para o cliente
 Descrição| O aplicativo devolve o dinheiro pago para o solicitante em caso de comprovação de serviço mal feito.
