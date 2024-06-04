@@ -80,7 +80,7 @@
 
 
 
-## UC06- Serviço agendado 
+## UC06- Serviço Programado 
 
 |Campo| Descrição|
 |---|---|
