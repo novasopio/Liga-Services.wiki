@@ -87,7 +87,7 @@
 | Requisitos Relacionados | RQF-S1 |
 | Descrição Detalhada     | Reserva um horário, data, local e os detalhes do serviço a ser prestado. |
 | Pré-Condições           | Cliente solicita agendar um serviço. |
-| Pós-Condição de Sucesso | Cobrança de sinal de 40% do valor do acordado. |
+| Pós-Condição de Sucesso | Cobrança de sinal de 30% do valor do acordado. |
 | Pós-Condição de Falha   | Reembolso. |
 | Atores Principais       | Cliente. |
 | Atores Secundários      | Prestador de Serviço. |
@@ -101,7 +101,7 @@
 | 1 | O cliente solicita um serviço agendado. |
 | 2  `estende`: UC05- Recomendações de serviços | O sistema recomenda prestadores de serviço conforme disponibilidade e recomendações. |
 | 3  `inclui`:  UC09- Selecionar dados e hora| Cliente seleciona prestador e agenda data e horário. |
-| 4 | É feita cobrança de 40% do pagamento adiantado ao cliente. |
+| 4 | É feita cobrança de 30% do pagamento adiantado ao cliente. |
 | 5 | Pagamento adiantado é realizado. |
 | 6 | Sistema notifica o prestador de serviço referente ao pagamento adiantado. |
 | 7 | O prestador vai até o local para realização do serviço. |
