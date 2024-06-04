@@ -147,7 +147,7 @@ Pós-condição| O cliente recebe uma lista de serviços recomendados.
 Efeitos colaterais| As recomendações podem não ser precisas se os dados do cliente estiverem incompletos.
 
 
-**RQF-S1**| Serviço Agendado 
+**RQF-S1**| Serviço programado
 -----------|--------------
 Função| Agendar um serviço com data e hora específica.
 Descrição| Reserva um horário, data, local e os detalhes do serviço a ser prestado. 
