@@ -1,4 +1,7 @@
 ## UC01 - Cadastro do cliente
+![diagrama de classes 2  drawio (5)](https://github.com/novasopio/Liga-Services/assets/163161334/505af5e8-8d6d-455a-adb5-d5136227d28f)
+
+
 
 ## UC14- Executar serviço solicitado
 
