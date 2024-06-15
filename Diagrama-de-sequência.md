@@ -1,5 +1,5 @@
 ## UC01 - Cadastro do cliente
-![](https://drive.google.com/file/d/1LjX13rBU92VTb_EugGA_VOnL_KA_JkLj/view?usp=sharing)
+
 ## UC14- Executar serviço solicitado
 
 ## UC06- Serviço Programado
