@@ -22,4 +22,5 @@
 
 ## UC17- Avaliação e Feedback
 
-![Diagrama sem nome (2)](https://github.com/novasopio/Liga-Services/assets/163205996/adba2074-4a22-47e5-ab2c-73a177e51465)
+![diagrama de classes 2  drawio (5)](https://github.com/novasopio/Liga-Services/assets/163161334/1cdccafb-00da-4142-8cae-88f1240d720c)
+
