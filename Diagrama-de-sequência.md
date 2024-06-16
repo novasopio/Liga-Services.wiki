@@ -1,5 +1,6 @@
 ## UC01 - Cadastro do cliente
 
+![diagrama de classes 2  drawio (3)](https://github.com/novasopio/Liga-Services/assets/163161334/b7105f28-890a-493f-be8a-064c1f09ae3d)
 
 
 ## UC14- Executar serviço solicitado
@@ -16,7 +17,7 @@
 
 ## UC19 - Cadastro do prestador de serviço 
 
-![diagrama de classes 2  drawio (7)](https://github.com/novasopio/Liga-Services/assets/163161334/e028dba8-18bb-4513-8898-9d44d3e4c558)
+![diagrama de classes 2  drawio (2)](https://github.com/novasopio/Liga-Services/assets/163161334/3a505582-653e-4911-b4f7-0881f45c5fa3)
 
 
 ## UC17- Avaliação e Feedback
