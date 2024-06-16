@@ -5,8 +5,7 @@
 
 ## UC14- Executar serviço solicitado
 
-![Diagrama sem nome (4)](https://github.com/novasopio/Liga-Services/assets/163205996/64fb1894-f8bd-4b05-8c69-470c9097f133)
-
+![diagrama de classes 2  drawio (6)](https://github.com/novasopio/Liga-Services/assets/163161334/8a68789c-7dfe-4718-ae3f-94e679cb9bbe)
 
 
 
